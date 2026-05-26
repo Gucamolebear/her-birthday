@@ -1,0 +1,84 @@
+{
+  "expo": {
+    "name": "DriveUp",
+    "slug": "driveup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5B4FE9"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.driveup.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "DriveUp uses your location to track driving sessions and measure distance covered.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "DriveUp needs background location access to automatically detect and track driving sessions.",
+        "NSLocationAlwaysUsageDescription": "DriveUp needs background location access to automatically detect and track driving sessions.",
+        "NSMotionUsageDescription": "DriveUp uses motion detection to automatically detect when you start driving.",
+        "UIBackgroundModes": ["location", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5B4FE9"
+      },
+      "package": "com.driveup.app",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "ACTIVITY_RECOGNITION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "DriveUp needs location access to track your driving sessions.",
+          "locationAlwaysPermission": "DriveUp needs background location access to automatically detect driving.",
+          "locationWhenInUsePermission": "DriveUp uses your location to track drive distance and duration.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#5B4FE9"
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "DriveUp uses motion sensors to detect when you start driving."
+        }
+      ]
+    ],
+    "scheme": "driveup",
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      },
+      "supabaseUrl": "YOUR_SUPABASE_URL",
+      "supabaseAnonKey": "YOUR_SUPABASE_ANON_KEY",
+      "stripePublishableKey": "YOUR_STRIPE_PUBLISHABLE_KEY",
+      "googleMapsApiKey": "YOUR_GOOGLE_MAPS_KEY"
+    }
+  }
+}
