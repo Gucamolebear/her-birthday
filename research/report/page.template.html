@@ -1,0 +1,806 @@
+<title>Overnight/Intraday Conflict — a factor that didn't work</title>
+<style>
+  :root {
+    --ground: #f1f3f4;
+    --surface: #ffffff;
+    --surface-2: #e8edef;
+    --ink: #141a1f;
+    --muted: #566670;
+    --rule: #d2dadd;
+    --accent: #0e5c63;
+    --accent-soft: #0e5c6314;
+    --null: #a02b45;
+    --null-soft: #a02b4514;
+    --ref: #2e6b4f;
+    --shadow: 0 1px 2px #141a1f0f, 0 8px 24px #141a1f0a;
+
+    --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono", Menlo, Consolas, monospace;
+
+    --col: 68ch;
+    --step-0: 1.0625rem;
+    --step-1: 1.32rem;
+    --step-2: 1.65rem;
+    --step-3: 2.1rem;
+    --step-4: 2.9rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #10161a;
+      --surface: #171f24;
+      --surface-2: #1d272d;
+      --ink: #e3e9ec;
+      --muted: #93a2ab;
+      --rule: #28343b;
+      --accent: #56b9c2;
+      --accent-soft: #56b9c21f;
+      --null: #e8798e;
+      --null-soft: #e8798e1f;
+      --ref: #7cc79f;
+      --shadow: 0 1px 2px #0006, 0 8px 24px #0004;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground: #10161a;
+    --surface: #171f24;
+    --surface-2: #1d272d;
+    --ink: #e3e9ec;
+    --muted: #93a2ab;
+    --rule: #28343b;
+    --accent: #56b9c2;
+    --accent-soft: #56b9c21f;
+    --null: #e8798e;
+    --null-soft: #e8798e1f;
+    --ref: #7cc79f;
+    --shadow: 0 1px 2px #0006, 0 8px 24px #0004;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: var(--step-0);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 78rem;
+    margin: 0 auto;
+    padding: 0 1.5rem 6rem;
+    display: grid;
+    grid-template-columns: 1fr min(var(--col), 100%) 1fr;
+  }
+  .wrap > * { grid-column: 2; }
+  .wrap > .bleed { grid-column: 1 / -1; }
+
+  /* ---------- masthead ---------- */
+
+  .masthead {
+    border-bottom: 1px solid var(--rule);
+    padding: 4.5rem 0 2.25rem;
+    margin-bottom: 2.75rem;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.1rem;
+  }
+  .eyebrow .tick { color: var(--accent); }
+
+  h1 {
+    font-size: var(--step-4);
+    line-height: 1.08;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    margin: 0 0 1rem;
+  }
+  .standfirst {
+    font-size: var(--step-1);
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0;
+    text-wrap: pretty;
+  }
+
+  /* ---------- headings & text ---------- */
+
+  h2 {
+    font-size: var(--step-2);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    margin: 3.5rem 0 0.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+  }
+  h2 .num {
+    font-family: var(--mono);
+    font-size: 0.7em;
+    color: var(--accent);
+    margin-right: 0.6em;
+    font-weight: 500;
+  }
+  h3 {
+    font-size: var(--step-1);
+    font-weight: 600;
+    margin: 2.25rem 0 0.5rem;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 1.15rem; text-wrap: pretty; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  strong { font-weight: 650; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.87em;
+    background: var(--surface-2);
+    padding: 0.1em 0.35em;
+    border-radius: 3px;
+  }
+  ul, ol { margin: 0 0 1.15rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.5rem; }
+
+  /* ---------- the verdict readout ---------- */
+
+  .readout {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--null);
+    box-shadow: var(--shadow);
+    padding: 1.75rem 1.9rem;
+    margin: 2.5rem 0;
+    border-radius: 3px;
+  }
+  .readout-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1rem;
+  }
+  .readout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+    gap: 1.4rem 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .metric-k {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .metric-v {
+    font-family: var(--mono);
+    font-size: var(--step-2);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+    display: block;
+  }
+  .metric-v.is-null { color: var(--null); }
+  .metric-v.is-ref { color: var(--ref); }
+  .readout-note {
+    margin: 0;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+
+  .verdict {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 0.32em 0.7em;
+    border-radius: 2px;
+    background: var(--null-soft);
+    color: var(--null);
+    border: 1px solid currentColor;
+  }
+  .verdict.pass { background: var(--accent-soft); color: var(--accent); }
+
+  /* ---------- tables ---------- */
+
+  .scroller {
+    overflow-x: auto;
+    margin: 1.5rem 0 1.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--surface);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: var(--mono);
+    font-size: 0.83rem;
+    font-variant-numeric: tabular-nums;
+  }
+  caption {
+    caption-side: top;
+    text-align: left;
+    padding: 0.9rem 1rem 0.7rem;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+  }
+  th, td { padding: 0.55rem 1rem; text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  thead th {
+    font-weight: 500;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  tbody tr + tr td { border-top: 1px solid var(--rule); }
+  tbody tr.control td { color: var(--muted); font-style: italic; }
+  tbody tr.highlight td { background: var(--null-soft); }
+  td.neg { color: var(--null); }
+  td.pos { color: var(--ref); }
+
+  /* ---------- figures ---------- */
+
+  figure { margin: 2rem 0 2.25rem; }
+  .plate {
+    /* Deliberately white in both themes: these are printed-figure plates with
+       dark ink, the same way a chart sits on paper inside a journal article. */
+    background: #ffffff;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 1rem;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+  }
+  .plate svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  figcaption {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-top: 0.75rem;
+    text-wrap: pretty;
+  }
+  .fig-missing {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  /* ---------- the two-legged bar diagram ---------- */
+
+  .legs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+    margin: 1.75rem 0 2rem;
+  }
+  .leg {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 1.15rem 1.25rem;
+  }
+  .leg h4 {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 0.55rem;
+  }
+  .leg.agree h4 { color: var(--ref); }
+  .leg.conflict h4 { color: var(--null); }
+  .leg p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+  .leg .formula {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--ink);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  pre {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    line-height: 1.6;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 1.1rem 1.25rem;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  pre code { background: none; padding: 0; font-size: inherit; }
+
+  blockquote {
+    margin: 1.75rem 0;
+    padding: 0.2rem 0 0.2rem 1.25rem;
+    border-left: 2px solid var(--accent);
+    color: var(--muted);
+    font-size: var(--step-1);
+    line-height: 1.5;
+  }
+  blockquote p:last-child { margin-bottom: 0; }
+
+  .footnote {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 40rem) {
+    :root { --step-4: 2.05rem; --step-3: 1.7rem; --step-2: 1.4rem; --step-1: 1.16rem; }
+    .masthead { padding-top: 2.75rem; }
+    .readout { padding: 1.35rem 1.25rem; }
+  }
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">
+      <span class="tick">◆</span><span>Quantitative research note</span>
+      <span>6,781 US equities</span>
+      <span>2011 – 2017</span>
+      <span>Null result</span>
+    </p>
+    <h1>A trading factor that doesn&rsquo;t work</h1>
+    <p class="standfirst">
+      I built a new US equity signal, tested it across four separate years on
+      up to 1,500 stocks, and it failed. So did all 438 of the famous alphas I
+      benchmarked it against. Here are the numbers.
+    </p>
+  </header>
+
+  <div class="readout">
+    <p class="readout-label">Verdict &mdash; deflated Sharpe test</p>
+    <div class="readout-grid">
+      <span>
+        <span class="metric-k">Best result found</span>
+        <span class="metric-v"><!--VAL:ds.best--></span>
+      </span>
+      <span>
+        <span class="metric-k">What pure noise gives</span>
+        <span class="metric-v"><!--VAL:ds.bar--></span>
+      </span>
+      <span>
+        <span class="metric-k">Probability it&rsquo;s real</span>
+        <span class="metric-v is-null"><!--VAL:ds.p--></span>
+      </span>
+      <span>
+        <span class="metric-k">Outcome</span>
+        <span class="metric-v"><span class="verdict">Does not survive</span></span>
+      </span>
+    </div>
+    <p class="readout-note">
+      Out of <!--VAL:grid--> tests, the single best information ratio beat what
+      random noise would have produced by <strong>0.0012</strong>. The
+      probability that it reflects genuine skill rather than the size of the
+      search is <strong><!--VAL:ds.p--></strong> &mdash; a coin flip.
+    </p>
+  </div>
+
+  <h2><span class="num">01</span>Where this came from</h2>
+  <p>
+    An Instagram reel demoing an AI trading agent. The repository in the screen
+    recording is <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a>
+    &mdash; an MIT-licensed research agent from HKU, shipping a &ldquo;zoo&rdquo; of 461
+    published quantitative signals: Kakushadze&rsquo;s <em>101 Formulaic Alphas</em>,
+    the GTJA 191 set, Qlib&rsquo;s 158 features, and a handful of academic and
+    fundamental factors.
+  </p>
+  <p>
+    The task was to invent a strategy nobody in that library had already
+    written, and test it honestly. The reel&rsquo;s own best line is the caption at
+    forty-four seconds: <em>&ldquo;Check the math so you do NOT fool yourself.&rdquo;</em>
+    This is an attempt to take that seriously.
+  </p>
+
+  <h2><span class="num">02</span>The idea</h2>
+  <p>
+    A daily price bar is really two different things glued together, and almost
+    every published factor throws the distinction away by working with
+    close-to-close returns.
+  </p>
+
+  <div class="legs">
+    <div class="leg agree">
+      <h4>The overnight leg</h4>
+      <span class="formula">gap = open<sub>t</sub> / close<sub>t&minus;1</sub> &minus; 1</span>
+      <p>The move made while the market was <strong>shut</strong>. Earnings, news,
+      overseas flow. Nobody could trade against it.</p>
+    </div>
+    <div class="leg conflict">
+      <h4>The intraday leg</h4>
+      <span class="formula">day = close<sub>t</sub> / open<sub>t</sub> &minus; 1</span>
+      <p>The move made while it was <strong>open</strong>. Reaction, liquidity
+      provision, a full day of two-sided argument.</p>
+    </div>
+  </div>
+
+  <p>The hypothesis was that the relationship between the two legs is the signal:</p>
+
+  <blockquote>
+    <p>
+      When the gap and the session <strong>agree</strong> &mdash; gap up, then climbs
+      all day &mdash; a full day of trading ratified the overnight news, so the move
+      should persist. When they <strong>conflict</strong> &mdash; gap up, then bleeds
+      down all day &mdash; the gap was an overreaction that traders spent the session
+      fading, so it should give itself back.
+    </p>
+  </blockquote>
+
+  <p>
+    So the factor scores only the <em>confirmed</em> part of recent movement,
+    signed by the gap that started it, and normalises by the stock&rsquo;s own
+    volatility so it isn&rsquo;t just ranking the jumpiest names:
+  </p>
+
+<pre><code>S     = sign(gap) · √|gap · day|    when gap · day &gt; 0, else 0
+raw   = decay_linear(S, 10) / ts_std(returns, 20)
+OIC   = rank(raw) − 0.5</code></pre>
+
+  <p>
+    Four variants were written &mdash; the core, a volume-weighted version, one
+    that only counts materially large gaps, and an undirected &ldquo;how often does
+    this stock get faded&rdquo; quality score. Two <strong>controls were registered
+    before any result was seen</strong>: plain momentum and plain reversal. That
+    ordering matters, because it makes the question &ldquo;is this just momentum in a
+    costume?&rdquo; impossible to dodge afterwards.
+  </p>
+
+  <h2><span class="num">03</span>The data, and one constraint</h2>
+  <p>
+    Every live market-data provider is blocked by this environment&rsquo;s network
+    policy &mdash; Yahoo, Nasdaq, SEC, FRED, Polygon, Alpaca, Tiingo, IEX and about
+    thirty more, all refused at the gateway. Only GitHub and PyPI are reachable.
+    The corpus is therefore a GitHub-hosted mirror of US daily bars:
+    <strong>7,195 tickers</strong> across NYSE, NASDAQ and NYSE MKT, split- and
+    dividend-adjusted, running from each listing&rsquo;s IPO to
+    <strong>10 November 2017</strong>.
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Study parameters</caption>
+      <tbody>
+        <tr><td>Tickers in the panel</td><td>6,781</td></tr>
+        <tr><td>Trading days</td><td>1,747 &nbsp;(2011-01-03 → 2017-11-10)</td></tr>
+        <tr><td>Universe, signal tests</td><td>1,500 most liquid</td></tr>
+        <tr><td>Universe, portfolio tests</td><td>500 – 1,000 most liquid</td></tr>
+        <tr><td>Liquidity screen</td><td>≥ $5 close, ≥ $1M median daily volume, ≥ 250 bars</td></tr>
+        <tr><td>Windows tested</td><td>4 × 12 months, non-overlapping</td></tr>
+        <tr class="highlight"><td>Primary out-of-sample window</td><td>2016-11-11 → 2017-11-10</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    The screen is point-in-time: it only ever reads bars from strictly
+    <em>before</em> the date it applies to, so the universe can&rsquo;t be quietly
+    picked with hindsight. <strong>The corpus ends in 2017 and says nothing about
+    2025&ndash;2026.</strong>
+  </p>
+
+  <h2><span class="num">04</span>Is it actually new?</h2>
+  <p>
+    Partly, and not in the way that would have helped. Averaged across every
+    trading day and stable across all four windows:
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Cross-sectional correlation with OIC #1</caption>
+      <thead>
+        <tr><th>Compared against</th><th>Correlation</th><th>Reading</th></tr>
+      </thead>
+      <tbody>
+        <tr class="highlight"><td>Momentum control</td><td>0.73 – 0.76</td><td>mostly the same thing</td></tr>
+        <tr><td>Reversal control</td><td>−0.25 – −0.28</td><td>mildly opposed</td></tr>
+        <tr><td>OIC #2 (volume-weighted)</td><td>0.93 – 0.95</td><td>near-duplicate</td></tr>
+        <tr><td>OIC #3 (material gaps only)</td><td>0.73 – 0.76</td><td>related</td></tr>
+        <tr><td>OIC #4 (fade rate)</td><td>≈ 0.00</td><td>genuinely independent</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    OIC is about three-quarters plain momentum. The confirmation filter does add
+    a real quarter of independent variation &mdash; the construction isn&rsquo;t a
+    relabelling. It simply doesn&rsquo;t add anything <em>useful</em>: the filtered
+    signal never out-predicts the unfiltered control it was built to beat.
+  </p>
+
+  <h2><span class="num">05</span>What the tests showed</h2>
+  <p>
+    The information coefficient measures how well a signal ranks tomorrow&rsquo;s
+    winners. Vibe-Trading&rsquo;s own threshold for calling a factor alive is
+    <code>IC &gt; 0.02</code> with <code>|t| &gt; 2</code>. Nothing here comes close,
+    and the sign flips between windows &mdash; the hallmark of noise.
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Mean information coefficient vs next-day returns, 1,500 names</caption>
+      <thead>
+        <tr><th>Factor</th><th>2013–14</th><th>2014–15</th><th>2015–16</th><th>2016–17 (OOS)</th></tr>
+      </thead>
+      <tbody>
+        <tr class="highlight"><td>oic_001 &nbsp;core</td><td class="pos">+0.0043</td><td class="pos">+0.0096</td><td class="pos">+0.0031</td><td class="neg">−0.0068</td></tr>
+        <tr><td>oic_002 &nbsp;volume</td><td class="pos">+0.0037</td><td class="pos">+0.0089</td><td class="pos">+0.0022</td><td class="neg">−0.0065</td></tr>
+        <tr><td>oic_003 &nbsp;material gap</td><td class="pos">+0.0049</td><td class="pos">+0.0062</td><td class="neg">−0.0047</td><td class="neg">−0.0049</td></tr>
+        <tr><td>oic_004 &nbsp;fade rate</td><td class="neg">−0.0027</td><td class="neg">−0.0012</td><td class="pos">+0.0049</td><td class="neg">−0.0010</td></tr>
+        <tr class="control"><td>ctl_001 momentum</td><td>+0.0032</td><td>+0.0063</td><td>+0.0012</td><td>−0.0080</td></tr>
+        <tr class="control"><td>ctl_002 reversal</td><td>+0.0123</td><td>+0.0034</td><td>−0.0009</td><td>+0.0011</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    The core factor declares a ten-day decay horizon, so judging it purely on
+    next-day returns would understate it. All five horizons were fixed by that
+    declaration <em>before</em> results were seen, and all five are reported.
+    Longer horizons don&rsquo;t rescue it: in the untouched window the factor is
+    negative at every single one.
+  </p>
+
+  <figure class="bleed">
+    <div class="plate"><!--FIG:horizon_ic--></div>
+    <figcaption>
+      Information coefficient by forward horizon, one line per window. Dashed
+      lines mark the ±0.02 threshold a factor must clear to be considered live.
+      Nothing approaches it, and the ordering of the windows changes at every
+      horizon.
+    </figcaption>
+  </figure>
+
+  <h3>The control condition that matters</h3>
+  <p>
+    A dead factor could just mean a broken pipeline. So every alpha in
+    Vibe-Trading&rsquo;s zoo was run through the identical panel, window and IC code.
+  </p>
+
+  <div class="readout">
+    <p class="readout-label">All 461 published alphas, same 1,500 stocks, same year</p>
+    <div class="readout-grid">
+      <span><span class="metric-k">Scored</span><span class="metric-v"><!--VAL:zoo.n--></span></span>
+      <span><span class="metric-k">Rated &ldquo;alive&rdquo;</span><span class="metric-v is-null">0</span></span>
+      <span><span class="metric-k">|t| &gt; 2</span><span class="metric-v"><!--VAL:zoo.t2--></span></span>
+      <span><span class="metric-k">|t| &gt; 3</span><span class="metric-v is-null"><!--VAL:zoo.t3--></span></span>
+    </div>
+    <p class="readout-note">
+      Roughly 22 alphas would clear |t| &gt; 2 by chance alone. Observing
+      <!--VAL:zoo.t2--> is what a pile of pure noise looks like. OIC ranks
+      <strong>#99 of 439</strong> &mdash; unremarkable inside an unremarkable crowd.
+    </p>
+  </div>
+
+  <figure class="bleed">
+    <div class="plate"><!--FIG:zoo_tstats--></div>
+    <figcaption>
+      The distribution of statistical significance across 438 published alphas.
+      If any of these carried a real edge on this universe, the right tail would
+      be fat. It isn&rsquo;t.
+    </figcaption>
+  </figure>
+
+  <h3>And in dollars</h3>
+  <p>
+    Top decile, equal weight, rebalanced weekly, executed through
+    Vibe-Trading&rsquo;s own US equity engine so the fills weren&rsquo;t graded by the same
+    code that produced the signal. The benchmark is an equal-weight
+    buy-and-hold of the same stocks at the same gross exposure.
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Out-of-sample window, Nov 2016 – Nov 2017, 500 stocks</caption>
+      <thead>
+        <tr><th>Strategy</th><th>Return</th><th>Sharpe</th><th>Max drawdown</th></tr>
+      </thead>
+      <tbody>
+        <tr class="highlight"><td>OIC #1, top decile</td><td>+14.1%</td><td>1.58</td><td class="neg">−5.0%</td></tr>
+        <tr class="control"><td>Control: momentum</td><td>+13.7%</td><td>1.68</td><td>−5.4%</td></tr>
+        <tr><td>Buy &amp; hold, equal weight</td><td class="pos">+15.2%</td><td class="pos">1.88</td><td class="pos">−3.5%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    It loses to doing nothing on every axis, while turning over roughly
+    three-quarters of the portfolio every week. It also fails to beat the plain
+    momentum control it was designed to improve on &mdash; the confirmation
+    filter buys nothing. Two further cross-checks at 300 and 1,000 stocks give
+    the same ordering, so this isn&rsquo;t an artefact of universe size.
+  </p>
+
+  <figure class="bleed">
+    <div class="plate"><!--FIG:equity--></div>
+    <figcaption>
+      Growth of $1 through the out-of-sample year. The flat, boring line is the
+      one that wins.
+    </figcaption>
+  </figure>
+
+  <h2><span class="num">06</span>Checking the math</h2>
+  <p>
+    Every number above is the output of a search: six factors, four windows,
+    five horizons &mdash; <strong><!--VAL:grid--> tests</strong>. The best of many
+    draws is positive even when nothing works, which is exactly the trap this
+    step exists to catch.
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Multiple-testing diagnostics</caption>
+      <thead>
+        <tr><th>Test</th><th>Result</th><th>Verdict</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nominally significant</td>
+          <td><!--VAL:fdr.significant--> of <!--VAL:grid--> &nbsp;(~<!--VAL:fdr.expected--> expected by chance)</td>
+          <td>fewer than noise</td>
+        </tr>
+        <tr>
+          <td>Survive Benjamini-Hochberg</td>
+          <td><!--VAL:fdr.rejected--></td>
+          <td>none</td>
+        </tr>
+        <tr class="highlight">
+          <td>Deflated Sharpe probability</td>
+          <td><!--VAL:ds.p--></td>
+          <td>coin flip</td>
+        </tr>
+        <tr>
+          <td>CSCV overfitting probability</td>
+          <td>0.971</td>
+          <td>corroborating</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    We found <em>fewer</em> apparently-significant results than random chance
+    would have produced. That is about as clean as a null result gets. The CSCV
+    figure carries a caveat worth stating: it ran over only three equity curves,
+    and the test is weak at that width &mdash; it corroborates, it doesn&rsquo;t
+    carry the argument. The deflated Sharpe does.
+  </p>
+
+  <h2><span class="num">07</span>How much money could it hold?</h2>
+  <p>
+    Capacity asks a different question from returns: at what account size do
+    your own orders start moving the price against you? Modelled with the
+    square-root impact law against each stock&rsquo;s average daily volume.
+  </p>
+
+  <div class="scroller">
+    <table>
+      <caption>Modelled trading friction by account size</caption>
+      <thead>
+        <tr><th>Account</th><th>Share of daily volume (95th pct)</th><th>Trades over the 1% line</th><th>Impact cost / year</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$10,000</td><td>0.000%</td><td>0.0%</td><td>13 bp</td></tr>
+        <tr><td>$100,000</td><td>0.003%</td><td>0.0%</td><td>42 bp</td></tr>
+        <tr><td>$1,000,000</td><td>0.035%</td><td>0.0%</td><td>131 bp</td></tr>
+        <tr class="highlight"><td>$10,000,000</td><td>0.35%</td><td>0.1%</td><td>415 bp</td></tr>
+        <tr><td>$100,000,000</td><td>3.5%</td><td>52.9%</td><td>1,313 bp</td></tr>
+        <tr><td>$1,000,000,000</td><td>34.8%</td><td>97.2%</td><td>4,152 bp</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure class="bleed">
+    <div class="plate"><!--FIG:capacity--></div>
+    <figcaption>
+      Impact cost and volume participation against account size. Costs stay
+      trivial for a long way, then bend sharply upward once orders become a
+      visible share of daily volume.
+    </figcaption>
+  </figure>
+
+  <p>
+    <strong>The ceiling is around <!--VAL:cap.comfortable-->.</strong> Adding
+    $10,000 a month, capacity wouldn&rsquo;t become the binding constraint for roughly
+    forty years. On a universe of liquid US stocks, size was never going to be
+    the problem. The missing edge is.
+  </p>
+  <p>
+    One number does deserve separate attention: <strong>annual turnover is
+    <!--VAL:cap.turnover-->&times;</strong>. Replacing three-quarters of the book
+    weekly demands an enormous gross edge just to break even on costs &mdash; a
+    design flaw independent of whether the signal predicts anything.
+  </p>
+
+  <h2><span class="num">08</span>What I take from this</h2>
+  <ol>
+    <li>
+      <strong>A sound story is not evidence.</strong> The economic reasoning
+      holds up, the construction genuinely captures something distinct from
+      momentum, and none of it produced predictive power.
+    </li>
+    <li>
+      <strong>The famous 461 didn&rsquo;t work here either.</strong> Published
+      formulaic alphas are largely fitted to their original market and era.
+      Downloading a factor library is not downloading an edge.
+    </li>
+    <li>
+      <strong>Multiple-testing correction is the whole game.</strong> In
+      isolation the best of those 120 tests looked mildly encouraging. Priced
+      against the search that found it, it was exactly noise. Without that step
+      I&rsquo;d have had a plausible story and a chart pointing up and to the right.
+    </li>
+    <li>
+      <strong>This strategy should not receive capital.</strong> It loses to
+      buy-and-hold in the one window never touched by a design decision.
+    </li>
+  </ol>
+
+  <h2><span class="num">09</span>Limitations, stated plainly</h2>
+  <ul>
+    <li>
+      <strong>Survivorship bias.</strong> The corpus only contains companies
+      still listed in late 2017, which biases returns <em>upward</em> &mdash; and
+      the strategy still lost. That strengthens the negative result rather than
+      weakening it.
+    </li>
+    <li>
+      <strong>It ends in 2017.</strong> Nothing here speaks to today&rsquo;s market.
+      A different regime could give a different answer; this study can&rsquo;t say.
+    </li>
+    <li>
+      <strong>The impact model is a model.</strong> How costs <em>scale</em> with
+      size is robust; the absolute basis points are an order-of-magnitude estimate.
+    </li>
+    <li>
+      <strong>Daily bars only.</strong> An overnight-versus-intraday hypothesis
+      really wants intraday data. Both legs here are reconstructed from four
+      prices a day.
+    </li>
+    <li>
+      <strong>Parameters were not swept.</strong> One decile scheme, one
+      rebalance frequency &mdash; deliberately. Sweeping is how 120 tests becomes
+      12,000 and the significance bar rises out of reach.
+    </li>
+  </ul>
+
+  <p class="footnote">
+    Built on <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a>,
+    which supplied the alpha operators, registry, IC machinery, execution engine
+    and multiple-testing statistics used throughout. This is a research study,
+    not investment advice. It documents a strategy that failed &mdash; please
+    don&rsquo;t trade it.
+  </p>
+
+</div>

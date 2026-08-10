@@ -24,5 +24,17 @@
     "ir_haircut": 0.00124,
     "deflated_probability": 0.507392,
     "survives": false
+  },
+  "cscv": {
+    "applicable": true,
+    "n_strategies": 3,
+    "n_observations": 251,
+    "n_splits": 8,
+    "probability_of_backtest_overfitting": 0.971429,
+    "strategies": [
+      "2016-11_2017-11__benchmark__equalweight",
+      "2016-11_2017-11__ctl_001__long",
+      "2016-11_2017-11__oic_001__long"
+    ]
   }
 }

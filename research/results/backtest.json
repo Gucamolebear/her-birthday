@@ -1,0 +1,117 @@
+{
+  "windows": [
+    {
+      "window": {
+        "start": "2016-11-11",
+        "end": "2017-11-10"
+      },
+      "universe_size": 500,
+      "trading_days": 252,
+      "slippage_us": 0.0005,
+      "results": [
+        {
+          "label": "2016-11_2017-11__oic_001__long",
+          "metrics": {
+            "final_value": 114116.10255707796,
+            "total_return": 0.14116102557077959,
+            "annual_return": 0.14116102557077959,
+            "max_drawdown": -0.05033018043881779,
+            "sharpe": 1.583598675635773,
+            "calmar": 2.8047,
+            "sortino": 2.2579,
+            "win_rate": 0.6941450626274396,
+            "profit_loss_ratio": 0.5805,
+            "profit_factor": 1.3174,
+            "max_consecutive_loss": 18,
+            "avg_holding_days": 4.5,
+            "trade_count": 6866,
+            "benchmark_return": 0.175784,
+            "excess_return": -0.034623,
+            "information_ratio": -0.5557,
+            "tracking_error": 0.053151,
+            "benchmark_beta": 0.8424,
+            "avg_turnover": 0.152999,
+            "total_turnover": 38.555805,
+            "rebalance_count": 50,
+            "rebalance_turnover_mean": 0.74328,
+            "rebalance_turnover_max": 0.95,
+            "risk_xray_hhi": 0.0025622530612244955,
+            "risk_xray_effective_n": 390.2815124444039,
+            "risk_xray_annualized_vol": 0.08261170834604832,
+            "risk_xray_max_drawdown": -0.02919310908496554,
+            "risk_xray_avg_invested": 0.9424603174603173
+          },
+          "run_dir": "/tmp/claude-0/-home-user-her-birthday/1418e621-77ac-5018-bc5e-519774cebcec/scratchpad/runs/2016-11_2017-11__oic_001__long"
+        },
+        {
+          "label": "2016-11_2017-11__ctl_001__long",
+          "metrics": {
+            "final_value": 113668.65226643915,
+            "total_return": 0.13668652266439163,
+            "annual_return": 0.13668652266439163,
+            "max_drawdown": -0.054402821843800166,
+            "sharpe": 1.6766167383406854,
+            "calmar": 2.5125,
+            "sortino": 2.3564,
+            "win_rate": 0.6916388929140704,
+            "profit_loss_ratio": 0.587,
+            "profit_factor": 1.3167,
+            "max_consecutive_loss": 16,
+            "avg_holding_days": 4.5,
+            "trade_count": 6901,
+            "benchmark_return": 0.180367,
+            "excess_return": -0.04368,
+            "information_ratio": -0.7383,
+            "tracking_error": 0.051421,
+            "benchmark_beta": 0.7638,
+            "avg_turnover": 0.153123,
+            "total_turnover": 38.586926,
+            "rebalance_count": 50,
+            "rebalance_turnover_mean": 0.74518,
+            "rebalance_turnover_max": 0.912,
+            "risk_xray_hhi": 0.0025379787755102053,
+            "risk_xray_effective_n": 394.01432732587443,
+            "risk_xray_annualized_vol": 0.0760659276792199,
+            "risk_xray_max_drawdown": -0.023298846609055807,
+            "risk_xray_avg_invested": 0.9424603174603173
+          },
+          "run_dir": "/tmp/claude-0/-home-user-her-birthday/1418e621-77ac-5018-bc5e-519774cebcec/scratchpad/runs/2016-11_2017-11__ctl_001__long"
+        },
+        {
+          "label": "2016-11_2017-11__benchmark__equalweight",
+          "metrics": {
+            "final_value": 115165.62867332864,
+            "total_return": 0.15165628673328646,
+            "annual_return": 0.15165628673328646,
+            "max_drawdown": -0.03503743601910638,
+            "sharpe": 1.878333891516507,
+            "calmar": 4.3284,
+            "sortino": 2.6981,
+            "win_rate": 0.7624221121584918,
+            "profit_loss_ratio": 0.9525,
+            "profit_factor": 3.0568,
+            "max_consecutive_loss": 10,
+            "avg_holding_days": 89.2,
+            "trade_count": 50072,
+            "benchmark_return": 0.171554,
+            "excess_return": -0.019897,
+            "information_ratio": -2.3336,
+            "tracking_error": 0.007497,
+            "benchmark_beta": 0.9418,
+            "avg_turnover": 0.008289,
+            "total_turnover": 2.088765,
+            "rebalance_count": 2,
+            "rebalance_turnover_mean": 0.237975,
+            "rebalance_turnover_max": 0.475,
+            "risk_xray_hhi": 0.002000000574875615,
+            "risk_xray_effective_n": 499.99985628113757,
+            "risk_xray_annualized_vol": 0.08188982795586096,
+            "risk_xray_max_drawdown": -0.036726975293691844,
+            "risk_xray_avg_invested": 0.9424376984126983
+          },
+          "run_dir": "/tmp/claude-0/-home-user-her-birthday/1418e621-77ac-5018-bc5e-519774cebcec/scratchpad/runs/2016-11_2017-11__benchmark__equalweight"
+        }
+      ]
+    }
+  ]
+}
