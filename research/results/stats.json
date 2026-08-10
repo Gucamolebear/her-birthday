@@ -1,0 +1,28 @@
+{
+  "search_grid_size": 120,
+  "false_discovery_rate": {
+    "n_tests": 120,
+    "alpha": 0.05,
+    "n_rejected": 0,
+    "n_nominally_significant": 4,
+    "expected_false_positives_at_5pct": 6.0,
+    "min_p_value": 0.023329,
+    "survivors": []
+  },
+  "deflated_sharpe": {
+    "applicable": true,
+    "statistic": "ic_information_ratio",
+    "n_trials": 80,
+    "best": {
+      "factor": "oic_004",
+      "window": "2015-11-11..2016-11-10",
+      "horizon": 10,
+      "ir": 0.2816
+    },
+    "trial_ir_dispersion": 0.114382,
+    "expected_max_ir_under_null": 0.28036,
+    "ir_haircut": 0.00124,
+    "deflated_probability": 0.507392,
+    "survives": false
+  }
+}

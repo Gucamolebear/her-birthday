@@ -1,0 +1,74 @@
+{
+  "window": {
+    "start": "2016-11-11",
+    "end": "2017-11-10"
+  },
+  "alpha": "oic_001",
+  "universe_size": 1000,
+  "gross_exposure": 0.95,
+  "annual_turnover_x": 75.63,
+  "n_name_days_traded": 8006,
+  "participation_limit": 0.01,
+  "impact_model": {
+    "form": "impact = coefficient * daily_vol * sqrt(participation)",
+    "coefficient": 1.0,
+    "adv_window": 20
+  },
+  "by_account_size": [
+    {
+      "account_usd": 10000,
+      "median_participation": 1e-06,
+      "p95_participation": 3e-06,
+      "max_participation": 1.4e-05,
+      "pct_trades_over_limit": 0.0,
+      "modelled_annual_impact_cost": 0.001313,
+      "modelled_annual_impact_bps": 13.1
+    },
+    {
+      "account_usd": 100000,
+      "median_participation": 1.1e-05,
+      "p95_participation": 3.5e-05,
+      "max_participation": 0.000143,
+      "pct_trades_over_limit": 0.0,
+      "modelled_annual_impact_cost": 0.004152,
+      "modelled_annual_impact_bps": 41.5
+    },
+    {
+      "account_usd": 1000000,
+      "median_participation": 0.000108,
+      "p95_participation": 0.000348,
+      "max_participation": 0.001427,
+      "pct_trades_over_limit": 0.0,
+      "modelled_annual_impact_cost": 0.013129,
+      "modelled_annual_impact_bps": 131.3
+    },
+    {
+      "account_usd": 10000000,
+      "median_participation": 0.001075,
+      "p95_participation": 0.003476,
+      "max_participation": 0.014272,
+      "pct_trades_over_limit": 0.0007,
+      "modelled_annual_impact_cost": 0.041516,
+      "modelled_annual_impact_bps": 415.2
+    },
+    {
+      "account_usd": 100000000,
+      "median_participation": 0.010751,
+      "p95_participation": 0.034763,
+      "max_participation": 0.142719,
+      "pct_trades_over_limit": 0.5289,
+      "modelled_annual_impact_cost": 0.131286,
+      "modelled_annual_impact_bps": 1312.9
+    },
+    {
+      "account_usd": 1000000000,
+      "median_participation": 0.107506,
+      "p95_participation": 0.347627,
+      "max_participation": 1.427194,
+      "pct_trades_over_limit": 0.9715,
+      "modelled_annual_impact_cost": 0.415162,
+      "modelled_annual_impact_bps": 4151.6
+    }
+  ],
+  "largest_comfortable_account_usd": 10000000
+}

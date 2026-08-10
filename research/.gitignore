@@ -1,0 +1,6 @@
+# Build noise
+__pycache__/
+*.pyc
+
+# Large data intermediates live in the scratch dir, never in git.
+*.parquet

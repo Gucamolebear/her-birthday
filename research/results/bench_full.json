@@ -1,0 +1,5823 @@
+{
+  "windows": [
+    {
+      "window": {
+        "start": "2013-11-11",
+        "end": "2014-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.003152,
+          "ic_std": 0.106439,
+          "ir": 0.0296,
+          "t_stat": 0.555,
+          "ic_positive_ratio": 0.4929,
+          "ic_count": 351,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.012307,
+          "ic_std": 0.109455,
+          "ir": 0.1124,
+          "t_stat": 2.151,
+          "ic_positive_ratio": 0.5765,
+          "ic_count": 366,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.004335,
+          "ic_std": 0.087096,
+          "ir": 0.0498,
+          "t_stat": 0.933,
+          "ic_positive_ratio": 0.5043,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.003721,
+          "ic_std": 0.083183,
+          "ir": 0.0447,
+          "t_stat": 0.828,
+          "ic_positive_ratio": 0.5073,
+          "ic_count": 343,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": 0.004872,
+          "ic_std": 0.069334,
+          "ir": 0.0703,
+          "t_stat": 1.221,
+          "ic_positive_ratio": 0.4868,
+          "ic_count": 302,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.0027,
+          "ic_std": 0.046079,
+          "ir": -0.0586,
+          "t_stat": -1.098,
+          "ic_positive_ratio": 0.4957,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3171,
+        "ctl_001~oic_001": 0.7278,
+        "ctl_001~oic_002": 0.7061,
+        "ctl_001~oic_003": 0.4863,
+        "ctl_001~oic_004": 0.0173,
+        "ctl_002~oic_001": -0.2504,
+        "ctl_002~oic_002": -0.2697,
+        "ctl_002~oic_003": -0.208,
+        "ctl_002~oic_004": -0.0263,
+        "oic_001~oic_002": 0.9337,
+        "oic_001~oic_003": 0.726,
+        "oic_001~oic_004": 0.0302,
+        "oic_002~oic_003": 0.7086,
+        "oic_002~oic_004": 0.0244,
+        "oic_003~oic_004": 0.0196
+      }
+    },
+    {
+      "window": {
+        "start": "2014-11-11",
+        "end": "2015-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.00635,
+          "ic_std": 0.13922,
+          "ir": 0.0456,
+          "t_stat": 0.854,
+          "ic_positive_ratio": 0.5271,
+          "ic_count": 351,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.003374,
+          "ic_std": 0.14488,
+          "ir": 0.0233,
+          "t_stat": 0.446,
+          "ic_positive_ratio": 0.5219,
+          "ic_count": 366,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.009557,
+          "ic_std": 0.124043,
+          "ir": 0.077,
+          "t_stat": 1.443,
+          "ic_positive_ratio": 0.5527,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.008937,
+          "ic_std": 0.116757,
+          "ir": 0.0765,
+          "t_stat": 1.418,
+          "ic_positive_ratio": 0.5452,
+          "ic_count": 343,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": 0.006227,
+          "ic_std": 0.109009,
+          "ir": 0.0571,
+          "t_stat": 0.993,
+          "ic_positive_ratio": 0.5033,
+          "ic_count": 302,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.001242,
+          "ic_std": 0.065605,
+          "ir": -0.0189,
+          "t_stat": -0.355,
+          "ic_positive_ratio": 0.5043,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3262,
+        "ctl_001~oic_001": 0.7411,
+        "ctl_001~oic_002": 0.7197,
+        "ctl_001~oic_003": 0.5172,
+        "ctl_001~oic_004": -0.0131,
+        "ctl_002~oic_001": -0.2585,
+        "ctl_002~oic_002": -0.276,
+        "ctl_002~oic_003": -0.2111,
+        "ctl_002~oic_004": -0.0019,
+        "oic_001~oic_002": 0.936,
+        "oic_001~oic_003": 0.7477,
+        "oic_001~oic_004": -0.0061,
+        "oic_002~oic_003": 0.732,
+        "oic_002~oic_004": -0.0081,
+        "oic_003~oic_004": -0.007
+      }
+    },
+    {
+      "window": {
+        "start": "2015-11-11",
+        "end": "2016-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 272,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.001211,
+          "ic_std": 0.133795,
+          "ir": 0.0091,
+          "t_stat": 0.141,
+          "ic_positive_ratio": 0.5021,
+          "ic_count": 243,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": -0.000879,
+          "ic_std": 0.151957,
+          "ir": -0.0058,
+          "t_stat": -0.108,
+          "ic_positive_ratio": 0.5187,
+          "ic_count": 347,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.003095,
+          "ic_std": 0.123072,
+          "ir": 0.0251,
+          "t_stat": 0.392,
+          "ic_positive_ratio": 0.5021,
+          "ic_count": 243,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.002212,
+          "ic_std": 0.114609,
+          "ir": 0.0193,
+          "t_stat": 0.291,
+          "ic_positive_ratio": 0.5154,
+          "ic_count": 227,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": -0.004683,
+          "ic_std": 0.105475,
+          "ir": -0.0444,
+          "t_stat": -0.535,
+          "ic_positive_ratio": 0.4483,
+          "ic_count": 145,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": 0.004908,
+          "ic_std": 0.060741,
+          "ir": 0.0808,
+          "t_stat": 1.26,
+          "ic_positive_ratio": 0.5267,
+          "ic_count": 243,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3238,
+        "ctl_001~oic_001": 0.751,
+        "ctl_001~oic_002": 0.7217,
+        "ctl_001~oic_003": 0.5235,
+        "ctl_001~oic_004": 0.0077,
+        "ctl_002~oic_001": -0.2558,
+        "ctl_002~oic_002": -0.2662,
+        "ctl_002~oic_003": -0.1916,
+        "ctl_002~oic_004": -0.0113,
+        "oic_001~oic_002": 0.9303,
+        "oic_001~oic_003": 0.7604,
+        "oic_001~oic_004": 0.0,
+        "oic_002~oic_003": 0.7397,
+        "oic_002~oic_004": -0.0107,
+        "oic_003~oic_004": -0.0164
+      }
+    },
+    {
+      "window": {
+        "start": "2016-11-11",
+        "end": "2017-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": -0.007982,
+          "ic_std": 0.115803,
+          "ir": -0.0689,
+          "t_stat": -1.239,
+          "ic_positive_ratio": 0.4737,
+          "ic_count": 323,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.001082,
+          "ic_std": 0.127578,
+          "ir": 0.0085,
+          "t_stat": 0.16,
+          "ic_positive_ratio": 0.4706,
+          "ic_count": 357,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": -0.006811,
+          "ic_std": 0.103189,
+          "ir": -0.066,
+          "t_stat": -1.186,
+          "ic_positive_ratio": 0.4706,
+          "ic_count": 323,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": -0.006523,
+          "ic_std": 0.099667,
+          "ir": -0.0655,
+          "t_stat": -1.162,
+          "ic_positive_ratio": 0.4698,
+          "ic_count": 315,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": -0.004945,
+          "ic_std": 0.089107,
+          "ir": -0.0555,
+          "t_stat": -0.919,
+          "ic_positive_ratio": 0.4927,
+          "ic_count": 274,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.00102,
+          "ic_std": 0.05812,
+          "ir": -0.0175,
+          "t_stat": -0.315,
+          "ic_positive_ratio": 0.5015,
+          "ic_count": 323,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3206,
+        "ctl_001~oic_001": 0.7568,
+        "ctl_001~oic_002": 0.7346,
+        "ctl_001~oic_003": 0.5247,
+        "ctl_001~oic_004": 0.0278,
+        "ctl_002~oic_001": -0.256,
+        "ctl_002~oic_002": -0.2761,
+        "ctl_002~oic_003": -0.2168,
+        "ctl_002~oic_004": -0.027,
+        "oic_001~oic_002": 0.945,
+        "oic_001~oic_003": 0.7454,
+        "oic_001~oic_004": 0.0362,
+        "oic_002~oic_003": 0.74,
+        "oic_002~oic_004": 0.0301,
+        "oic_003~oic_004": 0.0274
+      },
+      "zoo": {
+        "n_tested": 438,
+        "n_skipped": 24,
+        "rows": [
+          {
+            "id": "alpha101_010",
+            "ic_mean": 0.014599,
+            "ic_std": 0.096484,
+            "ir": 0.1513,
+            "t_stat": 2.851,
+            "ic_positive_ratio": 0.5634,
+            "ic_count": 355,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vsumn60",
+            "ic_mean": 0.007292,
+            "ic_std": 0.049142,
+            "ir": 0.1484,
+            "t_stat": 2.496,
+            "ic_positive_ratio": 0.6184,
+            "ic_count": 283,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "academic_carhart_mom",
+            "ic_mean": 0.022161,
+            "ic_std": 0.15153,
+            "ir": 0.1462,
+            "t_stat": 1.562,
+            "ic_positive_ratio": 0.5877,
+            "ic_count": 114,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vsumn20",
+            "ic_mean": 0.007623,
+            "ic_std": 0.052741,
+            "ir": 0.1445,
+            "t_stat": 2.598,
+            "ic_positive_ratio": 0.5944,
+            "ic_count": 323,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsumn30",
+            "ic_mean": 0.007473,
+            "ic_std": 0.05291,
+            "ir": 0.1412,
+            "t_stat": 2.499,
+            "ic_positive_ratio": 0.5495,
+            "ic_count": 313,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_009",
+            "ic_mean": 0.014164,
+            "ic_std": 0.104096,
+            "ir": 0.1361,
+            "t_stat": 2.564,
+            "ic_positive_ratio": 0.5521,
+            "ic_count": 355,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vsumn5",
+            "ic_mean": 0.006875,
+            "ic_std": 0.052528,
+            "ir": 0.1309,
+            "t_stat": 2.406,
+            "ic_positive_ratio": 0.5503,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vma60",
+            "ic_mean": 0.006792,
+            "ic_std": 0.056169,
+            "ir": 0.1209,
+            "t_stat": 2.038,
+            "ic_positive_ratio": 0.5599,
+            "ic_count": 284,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_034",
+            "ic_mean": 0.010833,
+            "ic_std": 0.091217,
+            "ir": 0.1188,
+            "t_stat": 2.234,
+            "ic_positive_ratio": 0.5593,
+            "ic_count": 354,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_146",
+            "ic_mean": 0.008247,
+            "ic_std": 0.069706,
+            "ir": 0.1183,
+            "t_stat": 2.126,
+            "ic_positive_ratio": 0.517,
+            "ic_count": 323,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_049",
+            "ic_mean": 0.010741,
+            "ic_std": 0.096126,
+            "ir": 0.1117,
+            "t_stat": 2.105,
+            "ic_positive_ratio": 0.5296,
+            "ic_count": 355,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vma30",
+            "ic_mean": 0.005821,
+            "ic_std": 0.055097,
+            "ir": 0.1056,
+            "t_stat": 1.872,
+            "ic_positive_ratio": 0.551,
+            "ic_count": 314,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_025",
+            "ic_mean": 0.01131,
+            "ic_std": 0.107848,
+            "ir": 0.1049,
+            "t_stat": 1.888,
+            "ic_positive_ratio": 0.5309,
+            "ic_count": 324,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_163",
+            "ic_mean": 0.011319,
+            "ic_std": 0.107861,
+            "ir": 0.1049,
+            "t_stat": 1.889,
+            "ic_positive_ratio": 0.5309,
+            "ic_count": 324,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_140",
+            "ic_mean": 0.010272,
+            "ic_std": 0.100667,
+            "ir": 0.102,
+            "t_stat": 1.594,
+            "ic_positive_ratio": 0.5492,
+            "ic_count": 244,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_028",
+            "ic_mean": 0.006657,
+            "ic_std": 0.065455,
+            "ir": 0.1017,
+            "t_stat": 1.819,
+            "ic_positive_ratio": 0.5406,
+            "ic_count": 320,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_191",
+            "ic_mean": 0.006657,
+            "ic_std": 0.065455,
+            "ir": 0.1017,
+            "t_stat": 1.819,
+            "ic_positive_ratio": 0.5406,
+            "ic_count": 320,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_cntp60",
+            "ic_mean": 0.012143,
+            "ic_std": 0.119944,
+            "ir": 0.1012,
+            "t_stat": 1.788,
+            "ic_positive_ratio": 0.5673,
+            "ic_count": 312,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_051",
+            "ic_mean": 0.009438,
+            "ic_std": 0.094271,
+            "ir": 0.1001,
+            "t_stat": 1.886,
+            "ic_positive_ratio": 0.5296,
+            "ic_count": 355,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_002",
+            "ic_mean": 0.003965,
+            "ic_std": 0.04011,
+            "ir": 0.0989,
+            "t_stat": 1.812,
+            "ic_positive_ratio": 0.5387,
+            "ic_count": 336,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_086",
+            "ic_mean": 0.006313,
+            "ic_std": 0.064033,
+            "ir": 0.0986,
+            "t_stat": 1.667,
+            "ic_positive_ratio": 0.5559,
+            "ic_count": 286,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_075",
+            "ic_mean": 0.004278,
+            "ic_std": 0.044244,
+            "ir": 0.0967,
+            "t_stat": 1.627,
+            "ic_positive_ratio": 0.5618,
+            "ic_count": 283,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_cntd60",
+            "ic_mean": 0.011574,
+            "ic_std": 0.12001,
+            "ir": 0.0964,
+            "t_stat": 1.704,
+            "ic_positive_ratio": 0.5641,
+            "ic_count": 312,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_013",
+            "ic_mean": 0.003969,
+            "ic_std": 0.041451,
+            "ir": 0.0958,
+            "t_stat": 1.763,
+            "ic_positive_ratio": 0.5487,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_099",
+            "ic_mean": 0.003969,
+            "ic_std": 0.041451,
+            "ir": 0.0958,
+            "t_stat": 1.763,
+            "ic_positive_ratio": 0.5487,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "academic_high52w",
+            "ic_mean": 0.01424,
+            "ic_std": 0.149091,
+            "ir": 0.0955,
+            "t_stat": 0.916,
+            "ic_positive_ratio": 0.5761,
+            "ic_count": 92,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_073",
+            "ic_mean": 0.00824,
+            "ic_std": 0.087825,
+            "ir": 0.0938,
+            "t_stat": 1.743,
+            "ic_positive_ratio": 0.513,
+            "ic_count": 345,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_090",
+            "ic_mean": 0.003588,
+            "ic_std": 0.040922,
+            "ir": 0.0877,
+            "t_stat": 1.614,
+            "ic_positive_ratio": 0.5369,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_032",
+            "ic_mean": 0.006849,
+            "ic_std": 0.078347,
+            "ir": 0.0874,
+            "t_stat": 0.913,
+            "ic_positive_ratio": 0.5872,
+            "ic_count": 109,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_016",
+            "ic_mean": 0.003382,
+            "ic_std": 0.040171,
+            "ir": 0.0842,
+            "t_stat": 1.541,
+            "ic_positive_ratio": 0.5104,
+            "ic_count": 335,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_154",
+            "ic_mean": 0.005932,
+            "ic_std": 0.073806,
+            "ir": 0.0804,
+            "t_stat": 0.974,
+            "ic_positive_ratio": 0.5442,
+            "ic_count": 147,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_cntp5",
+            "ic_mean": 0.007736,
+            "ic_std": 0.098297,
+            "ir": 0.0787,
+            "t_stat": 1.491,
+            "ic_positive_ratio": 0.5348,
+            "ic_count": 359,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_168",
+            "ic_mean": 0.004254,
+            "ic_std": 0.054525,
+            "ir": 0.078,
+            "t_stat": 1.404,
+            "ic_positive_ratio": 0.5432,
+            "ic_count": 324,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_vma20",
+            "ic_mean": 0.004254,
+            "ic_std": 0.054525,
+            "ir": 0.078,
+            "t_stat": 1.404,
+            "ic_positive_ratio": 0.5432,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_min30",
+            "ic_mean": 0.009475,
+            "ic_std": 0.123742,
+            "ir": 0.0766,
+            "t_stat": 1.357,
+            "ic_positive_ratio": 0.5287,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntd5",
+            "ic_mean": 0.007561,
+            "ic_std": 0.098969,
+            "ir": 0.0764,
+            "t_stat": 1.448,
+            "ic_positive_ratio": 0.5265,
+            "ic_count": 359,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_rsqr30",
+            "ic_mean": 0.004643,
+            "ic_std": 0.061156,
+            "ir": 0.0759,
+            "t_stat": 1.345,
+            "ic_positive_ratio": 0.5414,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_026",
+            "ic_mean": 0.003706,
+            "ic_std": 0.049851,
+            "ir": 0.0743,
+            "t_stat": 1.357,
+            "ic_positive_ratio": 0.5345,
+            "ic_count": 333,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_005",
+            "ic_mean": 0.003706,
+            "ic_std": 0.049851,
+            "ir": 0.0743,
+            "t_stat": 1.357,
+            "ic_positive_ratio": 0.5345,
+            "ic_count": 333,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_149",
+            "ic_mean": 0.010031,
+            "ic_std": 0.134967,
+            "ir": 0.0743,
+            "t_stat": 1.336,
+            "ic_positive_ratio": 0.5263,
+            "ic_count": 323,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "academic_strev",
+            "ic_mean": 0.009334,
+            "ic_std": 0.125793,
+            "ir": 0.0742,
+            "t_stat": 1.372,
+            "ic_positive_ratio": 0.5205,
+            "ic_count": 342,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_046",
+            "ic_mean": 0.006826,
+            "ic_std": 0.092943,
+            "ir": 0.0734,
+            "t_stat": 1.388,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_086",
+            "ic_mean": 0.006826,
+            "ic_std": 0.092943,
+            "ir": 0.0734,
+            "t_stat": 1.388,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_066",
+            "ic_mean": 0.005404,
+            "ic_std": 0.073777,
+            "ir": 0.0733,
+            "t_stat": 1.325,
+            "ic_positive_ratio": 0.5138,
+            "ic_count": 327,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_001",
+            "ic_mean": 0.003119,
+            "ic_std": 0.042524,
+            "ir": 0.0733,
+            "t_stat": 1.346,
+            "ic_positive_ratio": 0.5341,
+            "ic_count": 337,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_017",
+            "ic_mean": 0.007064,
+            "ic_std": 0.096457,
+            "ir": 0.0732,
+            "t_stat": 1.31,
+            "ic_positive_ratio": 0.55,
+            "ic_count": 320,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_142",
+            "ic_mean": 0.007064,
+            "ic_std": 0.096457,
+            "ir": 0.0732,
+            "t_stat": 1.31,
+            "ic_positive_ratio": 0.55,
+            "ic_count": 320,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_039",
+            "ic_mean": 0.006262,
+            "ic_std": 0.086636,
+            "ir": 0.0723,
+            "t_stat": 1.212,
+            "ic_positive_ratio": 0.5374,
+            "ic_count": 281,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_020",
+            "ic_mean": 0.007773,
+            "ic_std": 0.109123,
+            "ir": 0.0712,
+            "t_stat": 1.342,
+            "ic_positive_ratio": 0.5437,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_107",
+            "ic_mean": 0.007773,
+            "ic_std": 0.109123,
+            "ir": 0.0712,
+            "t_stat": 1.342,
+            "ic_positive_ratio": 0.5437,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "academic_rmw",
+            "ic_mean": 0.012123,
+            "ic_std": 0.171515,
+            "ir": 0.0707,
+            "t_stat": 1.189,
+            "ic_positive_ratio": 0.5194,
+            "ic_count": 283,
+            "theme": [
+              "quality"
+            ]
+          },
+          {
+            "id": "alpha101_012",
+            "ic_mean": 0.004118,
+            "ic_std": 0.058223,
+            "ir": 0.0707,
+            "t_stat": 1.333,
+            "ic_positive_ratio": 0.5465,
+            "ic_count": 355,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_064",
+            "ic_mean": 0.002839,
+            "ic_std": 0.040784,
+            "ir": 0.0696,
+            "t_stat": 1.278,
+            "ic_positive_ratio": 0.5252,
+            "ic_count": 337,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_083",
+            "ic_mean": 0.006744,
+            "ic_std": 0.09706,
+            "ir": 0.0695,
+            "t_stat": 1.276,
+            "ic_positive_ratio": 0.5519,
+            "ic_count": 337,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_114",
+            "ic_mean": 0.006744,
+            "ic_std": 0.09706,
+            "ir": 0.0695,
+            "t_stat": 1.276,
+            "ic_positive_ratio": 0.5519,
+            "ic_count": 337,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_024",
+            "ic_mean": 0.007118,
+            "ic_std": 0.102663,
+            "ir": 0.0693,
+            "t_stat": 1.304,
+            "ic_positive_ratio": 0.5621,
+            "ic_count": 354,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_111",
+            "ic_mean": 0.00627,
+            "ic_std": 0.091366,
+            "ir": 0.0686,
+            "t_stat": 1.302,
+            "ic_positive_ratio": 0.5333,
+            "ic_count": 360,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_153",
+            "ic_mean": 0.008216,
+            "ic_std": 0.12048,
+            "ir": 0.0682,
+            "t_stat": 1.22,
+            "ic_positive_ratio": 0.55,
+            "ic_count": 320,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_160",
+            "ic_mean": 0.005124,
+            "ic_std": 0.078859,
+            "ir": 0.065,
+            "t_stat": 1.17,
+            "ic_positive_ratio": 0.5432,
+            "ic_count": 324,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_016",
+            "ic_mean": 0.002824,
+            "ic_std": 0.043739,
+            "ir": 0.0646,
+            "t_stat": 1.189,
+            "ic_positive_ratio": 0.5428,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_083",
+            "ic_mean": 0.002824,
+            "ic_std": 0.043739,
+            "ir": 0.0646,
+            "t_stat": 1.189,
+            "ic_positive_ratio": 0.5428,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_imxd5",
+            "ic_mean": 0.006813,
+            "ic_std": 0.105534,
+            "ir": 0.0646,
+            "t_stat": 1.189,
+            "ic_positive_ratio": 0.5369,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_023",
+            "ic_mean": 0.006761,
+            "ic_std": 0.106149,
+            "ir": 0.0637,
+            "t_stat": 1.147,
+            "ic_positive_ratio": 0.5432,
+            "ic_count": 324,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_073",
+            "ic_mean": 0.003232,
+            "ic_std": 0.050916,
+            "ir": 0.0635,
+            "t_stat": 1.116,
+            "ic_positive_ratio": 0.5437,
+            "ic_count": 309,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_037",
+            "ic_mean": 0.005198,
+            "ic_std": 0.086508,
+            "ir": 0.0601,
+            "t_stat": 0.719,
+            "ic_positive_ratio": 0.5524,
+            "ic_count": 143,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_184",
+            "ic_mean": 0.005198,
+            "ic_std": 0.086508,
+            "ir": 0.0601,
+            "t_stat": 0.719,
+            "ic_positive_ratio": 0.5524,
+            "ic_count": 143,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_vma10",
+            "ic_mean": 0.003204,
+            "ic_std": 0.05383,
+            "ir": 0.0595,
+            "t_stat": 1.088,
+            "ic_positive_ratio": 0.5269,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_068",
+            "ic_mean": 0.003922,
+            "ic_std": 0.067167,
+            "ir": 0.0584,
+            "t_stat": 1.025,
+            "ic_positive_ratio": 0.5097,
+            "ic_count": 308,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_corr60",
+            "ic_mean": 0.004186,
+            "ic_std": 0.072543,
+            "ir": 0.0577,
+            "t_stat": 0.972,
+            "ic_positive_ratio": 0.5458,
+            "ic_count": 284,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "alpha101_036",
+            "ic_mean": 0.003183,
+            "ic_std": 0.055376,
+            "ir": 0.0575,
+            "t_stat": 0.69,
+            "ic_positive_ratio": 0.5208,
+            "ic_count": 144,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_vsumn10",
+            "ic_mean": 0.003019,
+            "ic_std": 0.052914,
+            "ir": 0.0571,
+            "t_stat": 1.041,
+            "ic_positive_ratio": 0.5225,
+            "ic_count": 333,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_sumd60",
+            "ic_mean": 0.00857,
+            "ic_std": 0.150542,
+            "ir": 0.0569,
+            "t_stat": 0.958,
+            "ic_positive_ratio": 0.5512,
+            "ic_count": 283,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sump60",
+            "ic_mean": 0.00857,
+            "ic_std": 0.150542,
+            "ir": 0.0569,
+            "t_stat": 0.958,
+            "ic_positive_ratio": 0.5512,
+            "ic_count": 283,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_015",
+            "ic_mean": 0.002318,
+            "ic_std": 0.040851,
+            "ir": 0.0568,
+            "t_stat": 1.045,
+            "ic_positive_ratio": 0.5487,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_032",
+            "ic_mean": 0.002318,
+            "ic_std": 0.040851,
+            "ir": 0.0568,
+            "t_stat": 1.045,
+            "ic_positive_ratio": 0.5487,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_055",
+            "ic_mean": 0.002061,
+            "ic_std": 0.036734,
+            "ir": 0.0561,
+            "t_stat": 1.015,
+            "ic_positive_ratio": 0.5291,
+            "ic_count": 327,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_imxd60",
+            "ic_mean": 0.007432,
+            "ic_std": 0.132623,
+            "ir": 0.056,
+            "t_stat": 0.944,
+            "ic_positive_ratio": 0.5599,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_033",
+            "ic_mean": 0.006451,
+            "ic_std": 0.115496,
+            "ir": 0.0559,
+            "t_stat": 1.061,
+            "ic_positive_ratio": 0.5291,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_072",
+            "ic_mean": 0.003,
+            "ic_std": 0.054408,
+            "ir": 0.0551,
+            "t_stat": 0.934,
+            "ic_positive_ratio": 0.5296,
+            "ic_count": 287,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_044",
+            "ic_mean": 0.002407,
+            "ic_std": 0.044102,
+            "ir": 0.0546,
+            "t_stat": 1.005,
+            "ic_positive_ratio": 0.5398,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_062",
+            "ic_mean": 0.002407,
+            "ic_std": 0.044102,
+            "ir": 0.0546,
+            "t_stat": 1.005,
+            "ic_positive_ratio": 0.5398,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_045",
+            "ic_mean": 0.002525,
+            "ic_std": 0.046611,
+            "ir": 0.0542,
+            "t_stat": 0.968,
+            "ic_positive_ratio": 0.5486,
+            "ic_count": 319,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_113",
+            "ic_mean": 0.002525,
+            "ic_std": 0.046611,
+            "ir": 0.0542,
+            "t_stat": 0.968,
+            "ic_positive_ratio": 0.5486,
+            "ic_count": 319,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_sumd5",
+            "ic_mean": 0.006333,
+            "ic_std": 0.119026,
+            "ir": 0.0532,
+            "t_stat": 0.978,
+            "ic_positive_ratio": 0.5059,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sump5",
+            "ic_mean": 0.006335,
+            "ic_std": 0.11903,
+            "ir": 0.0532,
+            "t_stat": 0.978,
+            "ic_positive_ratio": 0.5059,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_156",
+            "ic_mean": 0.004059,
+            "ic_std": 0.077275,
+            "ir": 0.0525,
+            "t_stat": 0.963,
+            "ic_positive_ratio": 0.5089,
+            "ic_count": 336,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_129",
+            "ic_mean": 0.004554,
+            "ic_std": 0.087114,
+            "ir": 0.0523,
+            "t_stat": 0.983,
+            "ic_positive_ratio": 0.5085,
+            "ic_count": 354,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_088",
+            "ic_mean": 0.005761,
+            "ic_std": 0.110896,
+            "ir": 0.0519,
+            "t_stat": 0.952,
+            "ic_positive_ratio": 0.5417,
+            "ic_count": 336,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_182",
+            "ic_mean": 0.004583,
+            "ic_std": 0.088798,
+            "ir": 0.0516,
+            "t_stat": 0.963,
+            "ic_positive_ratio": 0.5431,
+            "ic_count": 348,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_054",
+            "ic_mean": 0.00486,
+            "ic_std": 0.097628,
+            "ir": 0.0498,
+            "t_stat": 0.946,
+            "ic_positive_ratio": 0.4986,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_010",
+            "ic_mean": 0.006086,
+            "ic_std": 0.122153,
+            "ir": 0.0498,
+            "t_stat": 0.917,
+            "ic_positive_ratio": 0.5398,
+            "ic_count": 339,
+            "theme": [
+              "volatility",
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_min10",
+            "ic_mean": 0.005874,
+            "ic_std": 0.118172,
+            "ir": 0.0497,
+            "t_stat": 0.908,
+            "ic_positive_ratio": 0.524,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_093",
+            "ic_mean": 0.004024,
+            "ic_std": 0.081818,
+            "ir": 0.0492,
+            "t_stat": 0.918,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 348,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_003",
+            "ic_mean": 0.005091,
+            "ic_std": 0.103854,
+            "ir": 0.049,
+            "t_stat": 0.928,
+            "ic_positive_ratio": 0.5391,
+            "ic_count": 358,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_171",
+            "ic_mean": 0.004783,
+            "ic_std": 0.100021,
+            "ir": 0.0478,
+            "t_stat": 0.909,
+            "ic_positive_ratio": 0.5125,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_min20",
+            "ic_mean": 0.005829,
+            "ic_std": 0.121833,
+            "ir": 0.0478,
+            "t_stat": 0.861,
+            "ic_positive_ratio": 0.4969,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vma5",
+            "ic_mean": 0.002552,
+            "ic_std": 0.053446,
+            "ir": 0.0478,
+            "t_stat": 0.879,
+            "ic_positive_ratio": 0.5015,
+            "ic_count": 339,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_049",
+            "ic_mean": 0.005463,
+            "ic_std": 0.117121,
+            "ir": 0.0466,
+            "t_stat": 0.878,
+            "ic_positive_ratio": 0.5282,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_beta60",
+            "ic_mean": 0.006578,
+            "ic_std": 0.143925,
+            "ir": 0.0457,
+            "t_stat": 0.8,
+            "ic_positive_ratio": 0.5229,
+            "ic_count": 306,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_roc60",
+            "ic_mean": 0.006578,
+            "ic_std": 0.143926,
+            "ir": 0.0457,
+            "t_stat": 0.8,
+            "ic_positive_ratio": 0.5229,
+            "ic_count": 306,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_092",
+            "ic_mean": 0.00231,
+            "ic_std": 0.051001,
+            "ir": 0.0453,
+            "t_stat": 0.834,
+            "ic_positive_ratio": 0.5103,
+            "ic_count": 339,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_040",
+            "ic_mean": 0.002775,
+            "ic_std": 0.061553,
+            "ir": 0.0451,
+            "t_stat": 0.824,
+            "ic_positive_ratio": 0.521,
+            "ic_count": 334,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_042",
+            "ic_mean": 0.002775,
+            "ic_std": 0.061553,
+            "ir": 0.0451,
+            "t_stat": 0.824,
+            "ic_positive_ratio": 0.521,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_qtld30",
+            "ic_mean": 0.005596,
+            "ic_std": 0.124683,
+            "ir": 0.0449,
+            "t_stat": 0.795,
+            "ic_positive_ratio": 0.5191,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_174",
+            "ic_mean": 0.004101,
+            "ic_std": 0.092733,
+            "ir": 0.0442,
+            "t_stat": 0.796,
+            "ic_positive_ratio": 0.5154,
+            "ic_count": 324,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_061",
+            "ic_mean": 0.003869,
+            "ic_std": 0.087671,
+            "ir": 0.0441,
+            "t_stat": 0.753,
+            "ic_positive_ratio": 0.4811,
+            "ic_count": 291,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_011",
+            "ic_mean": 0.003771,
+            "ic_std": 0.086596,
+            "ir": 0.0435,
+            "t_stat": 0.801,
+            "ic_positive_ratio": 0.5266,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_imax60",
+            "ic_mean": 0.004931,
+            "ic_std": 0.119108,
+            "ir": 0.0414,
+            "t_stat": 0.698,
+            "ic_positive_ratio": 0.5458,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imin30",
+            "ic_mean": 0.004318,
+            "ic_std": 0.106061,
+            "ir": 0.0407,
+            "t_stat": 0.721,
+            "ic_positive_ratio": 0.5255,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_min60",
+            "ic_mean": 0.005535,
+            "ic_std": 0.137697,
+            "ir": 0.0402,
+            "t_stat": 0.677,
+            "ic_positive_ratio": 0.4859,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_053",
+            "ic_mean": 0.003461,
+            "ic_std": 0.088454,
+            "ir": 0.0391,
+            "t_stat": 0.732,
+            "ic_positive_ratio": 0.52,
+            "ic_count": 350,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_077",
+            "ic_mean": 0.003313,
+            "ic_std": 0.08469,
+            "ir": 0.0391,
+            "t_stat": 0.685,
+            "ic_positive_ratio": 0.5407,
+            "ic_count": 307,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_161",
+            "ic_mean": 0.003257,
+            "ic_std": 0.084922,
+            "ir": 0.0384,
+            "t_stat": 0.698,
+            "ic_positive_ratio": 0.5378,
+            "ic_count": 331,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_087",
+            "ic_mean": 0.002782,
+            "ic_std": 0.072543,
+            "ir": 0.0383,
+            "t_stat": 0.693,
+            "ic_positive_ratio": 0.4893,
+            "ic_count": 327,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "alpha101_057",
+            "ic_mean": 0.003719,
+            "ic_std": 0.100634,
+            "ir": 0.037,
+            "t_stat": 0.654,
+            "ic_positive_ratio": 0.5431,
+            "ic_count": 313,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_002",
+            "ic_mean": 0.003404,
+            "ic_std": 0.093237,
+            "ir": 0.0365,
+            "t_stat": 0.688,
+            "ic_positive_ratio": 0.5155,
+            "ic_count": 355,
+            "theme": [
+              "reversal",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_175",
+            "ic_mean": 0.003055,
+            "ic_std": 0.084078,
+            "ir": 0.0363,
+            "t_stat": 0.667,
+            "ic_positive_ratio": 0.5252,
+            "ic_count": 337,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_189",
+            "ic_mean": 0.002768,
+            "ic_std": 0.078018,
+            "ir": 0.0355,
+            "t_stat": 0.647,
+            "ic_positive_ratio": 0.4955,
+            "ic_count": 333,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_kup2",
+            "ic_mean": 0.00284,
+            "ic_std": 0.080041,
+            "ir": 0.0355,
+            "t_stat": 0.674,
+            "ic_positive_ratio": 0.4986,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_185",
+            "ic_mean": 0.003316,
+            "ic_std": 0.095919,
+            "ir": 0.0346,
+            "t_stat": 0.657,
+            "ic_positive_ratio": 0.5208,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_098",
+            "ic_mean": 0.003291,
+            "ic_std": 0.095268,
+            "ir": 0.0345,
+            "t_stat": 0.65,
+            "ic_positive_ratio": 0.5198,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_ma30",
+            "ic_mean": 0.004346,
+            "ic_std": 0.126364,
+            "ir": 0.0344,
+            "t_stat": 0.609,
+            "ic_positive_ratio": 0.5223,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rsqr20",
+            "ic_mean": 0.002158,
+            "ic_std": 0.063554,
+            "ir": 0.034,
+            "t_stat": 0.611,
+            "ic_positive_ratio": 0.5062,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rsv5",
+            "ic_mean": 0.003736,
+            "ic_std": 0.11421,
+            "ir": 0.0327,
+            "t_stat": 0.602,
+            "ic_positive_ratio": 0.5074,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_187",
+            "ic_mean": 0.003022,
+            "ic_std": 0.093074,
+            "ir": 0.0325,
+            "t_stat": 0.584,
+            "ic_positive_ratio": 0.5015,
+            "ic_count": 323,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_060",
+            "ic_mean": 0.002818,
+            "ic_std": 0.086988,
+            "ir": 0.0324,
+            "t_stat": 0.592,
+            "ic_positive_ratio": 0.509,
+            "ic_count": 334,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_058",
+            "ic_mean": 0.003353,
+            "ic_std": 0.103408,
+            "ir": 0.0324,
+            "t_stat": 0.605,
+            "ic_positive_ratio": 0.5259,
+            "ic_count": 348,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntp20",
+            "ic_mean": 0.003353,
+            "ic_std": 0.103408,
+            "ir": 0.0324,
+            "t_stat": 0.605,
+            "ic_positive_ratio": 0.5259,
+            "ic_count": 348,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_imax5",
+            "ic_mean": 0.003013,
+            "ic_std": 0.095616,
+            "ir": 0.0315,
+            "t_stat": 0.58,
+            "ic_positive_ratio": 0.5251,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_056",
+            "ic_mean": 0.002061,
+            "ic_std": 0.066845,
+            "ir": 0.0308,
+            "t_stat": 0.52,
+            "ic_positive_ratio": 0.507,
+            "ic_count": 284,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_cntd20",
+            "ic_mean": 0.003156,
+            "ic_std": 0.104139,
+            "ir": 0.0303,
+            "t_stat": 0.565,
+            "ic_positive_ratio": 0.5201,
+            "ic_count": 348,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_014",
+            "ic_mean": 0.001523,
+            "ic_std": 0.052923,
+            "ir": 0.0288,
+            "t_stat": 0.526,
+            "ic_positive_ratio": 0.506,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_050",
+            "ic_mean": 0.001089,
+            "ic_std": 0.037822,
+            "ir": 0.0288,
+            "t_stat": 0.527,
+            "ic_positive_ratio": 0.5164,
+            "ic_count": 335,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_136",
+            "ic_mean": 0.001523,
+            "ic_std": 0.052923,
+            "ir": 0.0288,
+            "t_stat": 0.526,
+            "ic_positive_ratio": 0.506,
+            "ic_count": 334,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_qtld20",
+            "ic_mean": 0.003432,
+            "ic_std": 0.120176,
+            "ir": 0.0286,
+            "t_stat": 0.514,
+            "ic_positive_ratio": 0.4753,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_043",
+            "ic_mean": 0.002632,
+            "ic_std": 0.094989,
+            "ir": 0.0277,
+            "t_stat": 0.524,
+            "ic_positive_ratio": 0.5615,
+            "ic_count": 358,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_034",
+            "ic_mean": 0.003324,
+            "ic_std": 0.121324,
+            "ir": 0.0274,
+            "t_stat": 0.499,
+            "ic_positive_ratio": 0.488,
+            "ic_count": 332,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_157",
+            "ic_mean": 0.002604,
+            "ic_std": 0.09642,
+            "ir": 0.027,
+            "t_stat": 0.492,
+            "ic_positive_ratio": 0.4669,
+            "ic_count": 332,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_rsqr60",
+            "ic_mean": 0.001806,
+            "ic_std": 0.066944,
+            "ir": 0.027,
+            "t_stat": 0.455,
+            "ic_positive_ratio": 0.5387,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntp10",
+            "ic_mean": 0.002553,
+            "ic_std": 0.095966,
+            "ir": 0.0266,
+            "t_stat": 0.501,
+            "ic_positive_ratio": 0.5324,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_cntd10",
+            "ic_mean": 0.002547,
+            "ic_std": 0.096575,
+            "ir": 0.0264,
+            "t_stat": 0.497,
+            "ic_positive_ratio": 0.5296,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_177",
+            "ic_mean": 0.002553,
+            "ic_std": 0.10025,
+            "ir": 0.0255,
+            "t_stat": 0.458,
+            "ic_positive_ratio": 0.5154,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_029",
+            "ic_mean": 0.002399,
+            "ic_std": 0.096331,
+            "ir": 0.0249,
+            "t_stat": 0.454,
+            "ic_positive_ratio": 0.4655,
+            "ic_count": 333,
+            "theme": [
+              "reversal",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_028",
+            "ic_mean": 0.002668,
+            "ic_std": 0.112819,
+            "ir": 0.0237,
+            "t_stat": 0.433,
+            "ic_positive_ratio": 0.5313,
+            "ic_count": 335,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_038",
+            "ic_mean": 0.00267,
+            "ic_std": 0.115865,
+            "ir": 0.023,
+            "t_stat": 0.421,
+            "ic_positive_ratio": 0.5359,
+            "ic_count": 334,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_014",
+            "ic_mean": 0.002504,
+            "ic_std": 0.112132,
+            "ir": 0.0223,
+            "t_stat": 0.422,
+            "ic_positive_ratio": 0.5014,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_min5",
+            "ic_mean": 0.002699,
+            "ic_std": 0.122602,
+            "ir": 0.022,
+            "t_stat": 0.405,
+            "ic_positive_ratio": 0.5221,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_qtld60",
+            "ic_mean": 0.003025,
+            "ic_std": 0.137292,
+            "ir": 0.022,
+            "t_stat": 0.371,
+            "ic_positive_ratio": 0.4859,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rsv60",
+            "ic_mean": 0.003082,
+            "ic_std": 0.139904,
+            "ir": 0.022,
+            "t_stat": 0.371,
+            "ic_positive_ratio": 0.5352,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_018",
+            "ic_mean": 0.001977,
+            "ic_std": 0.091587,
+            "ir": 0.0216,
+            "t_stat": 0.394,
+            "ic_positive_ratio": 0.5479,
+            "ic_count": 334,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_sumn10",
+            "ic_mean": 0.002542,
+            "ic_std": 0.117531,
+            "ir": 0.0216,
+            "t_stat": 0.395,
+            "ic_positive_ratio": 0.4955,
+            "ic_count": 333,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_042",
+            "ic_mean": 0.002579,
+            "ic_std": 0.120653,
+            "ir": 0.0214,
+            "t_stat": 0.406,
+            "ic_positive_ratio": 0.4986,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_120",
+            "ic_mean": 0.002579,
+            "ic_std": 0.120653,
+            "ir": 0.0214,
+            "t_stat": 0.406,
+            "ic_positive_ratio": 0.4986,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_qtlu30",
+            "ic_mean": 0.002668,
+            "ic_std": 0.127306,
+            "ir": 0.021,
+            "t_stat": 0.371,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_ma20",
+            "ic_mean": 0.002582,
+            "ic_std": 0.123702,
+            "ir": 0.0209,
+            "t_stat": 0.376,
+            "ic_positive_ratio": 0.4815,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_006",
+            "ic_mean": 0.001178,
+            "ic_std": 0.056542,
+            "ir": 0.0208,
+            "t_stat": 0.381,
+            "ic_positive_ratio": 0.491,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_139",
+            "ic_mean": 0.001178,
+            "ic_std": 0.056542,
+            "ir": 0.0208,
+            "t_stat": 0.381,
+            "ic_positive_ratio": 0.491,
+            "ic_count": 334,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_sumn30",
+            "ic_mean": 0.002687,
+            "ic_std": 0.129479,
+            "ir": 0.0208,
+            "t_stat": 0.367,
+            "ic_positive_ratio": 0.5304,
+            "ic_count": 313,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_corr30",
+            "ic_mean": 0.001252,
+            "ic_std": 0.061816,
+            "ir": 0.0203,
+            "t_stat": 0.359,
+            "ic_positive_ratio": 0.5223,
+            "ic_count": 314,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_ma10",
+            "ic_mean": 0.002362,
+            "ic_std": 0.122258,
+            "ir": 0.0193,
+            "t_stat": 0.353,
+            "ic_positive_ratio": 0.485,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_115",
+            "ic_mean": 0.000913,
+            "ic_std": 0.048167,
+            "ir": 0.0189,
+            "t_stat": 0.331,
+            "ic_positive_ratio": 0.5115,
+            "ic_count": 305,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "academic_retskew",
+            "ic_mean": 0.001514,
+            "ic_std": 0.080549,
+            "ir": 0.0188,
+            "t_stat": 0.316,
+            "ic_positive_ratio": 0.4876,
+            "ic_count": 283,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_cntp30",
+            "ic_mean": 0.001898,
+            "ic_std": 0.103546,
+            "ir": 0.0183,
+            "t_stat": 0.339,
+            "ic_positive_ratio": 0.5058,
+            "ic_count": 342,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_004",
+            "ic_mean": 0.001934,
+            "ic_std": 0.106456,
+            "ir": 0.0182,
+            "t_stat": 0.332,
+            "ic_positive_ratio": 0.4806,
+            "ic_count": 335,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_078",
+            "ic_mean": 0.000916,
+            "ic_std": 0.050969,
+            "ir": 0.018,
+            "t_stat": 0.3,
+            "ic_positive_ratio": 0.4839,
+            "ic_count": 279,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_108",
+            "ic_mean": 0.001368,
+            "ic_std": 0.079295,
+            "ir": 0.0173,
+            "t_stat": 0.255,
+            "ic_positive_ratio": 0.5114,
+            "ic_count": 219,
+            "theme": [
+              "reversal",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_qtld10",
+            "ic_mean": 0.002006,
+            "ic_std": 0.118112,
+            "ir": 0.017,
+            "t_stat": 0.31,
+            "ic_positive_ratio": 0.494,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_qtld5",
+            "ic_mean": 0.002013,
+            "ic_std": 0.12195,
+            "ir": 0.0165,
+            "t_stat": 0.304,
+            "ic_positive_ratio": 0.4867,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_qtlu20",
+            "ic_mean": 0.00205,
+            "ic_std": 0.125135,
+            "ir": 0.0164,
+            "t_stat": 0.295,
+            "ic_positive_ratio": 0.4938,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_022",
+            "ic_mean": 0.001979,
+            "ic_std": 0.122797,
+            "ir": 0.0161,
+            "t_stat": 0.295,
+            "ic_positive_ratio": 0.5224,
+            "ic_count": 335,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_037",
+            "ic_mean": 0.001572,
+            "ic_std": 0.098725,
+            "ir": 0.0159,
+            "t_stat": 0.288,
+            "ic_positive_ratio": 0.4939,
+            "ic_count": 328,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_013",
+            "ic_mean": 0.001985,
+            "ic_std": 0.126973,
+            "ir": 0.0156,
+            "t_stat": 0.297,
+            "ic_positive_ratio": 0.5319,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_126",
+            "ic_mean": 0.001973,
+            "ic_std": 0.126989,
+            "ir": 0.0155,
+            "t_stat": 0.295,
+            "ic_positive_ratio": 0.5319,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_008",
+            "ic_mean": 0.001524,
+            "ic_std": 0.098873,
+            "ir": 0.0154,
+            "t_stat": 0.28,
+            "ic_positive_ratio": 0.4939,
+            "ic_count": 330,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_041",
+            "ic_mean": 0.001248,
+            "ic_std": 0.082484,
+            "ir": 0.0151,
+            "t_stat": 0.288,
+            "ic_positive_ratio": 0.4958,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_001",
+            "ic_mean": 0.001354,
+            "ic_std": 0.091764,
+            "ir": 0.0148,
+            "t_stat": 0.272,
+            "ic_positive_ratio": 0.5044,
+            "ic_count": 339,
+            "theme": [
+              "reversal",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_046",
+            "ic_mean": 0.001798,
+            "ic_std": 0.124619,
+            "ir": 0.0144,
+            "t_stat": 0.258,
+            "ic_positive_ratio": 0.4813,
+            "ic_count": 320,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_173",
+            "ic_mean": 0.001761,
+            "ic_std": 0.12759,
+            "ir": 0.0138,
+            "t_stat": 0.262,
+            "ic_positive_ratio": 0.5319,
+            "ic_count": 361,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_qtlu10",
+            "ic_mean": 0.001705,
+            "ic_std": 0.12429,
+            "ir": 0.0137,
+            "t_stat": 0.251,
+            "ic_positive_ratio": 0.491,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_103",
+            "ic_mean": 0.001251,
+            "ic_std": 0.101763,
+            "ir": 0.0123,
+            "t_stat": 0.221,
+            "ic_positive_ratio": 0.5031,
+            "ic_count": 324,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_cntd30",
+            "ic_mean": 0.001252,
+            "ic_std": 0.103878,
+            "ir": 0.012,
+            "t_stat": 0.223,
+            "ic_positive_ratio": 0.5146,
+            "ic_count": 342,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_121",
+            "ic_mean": 0.001186,
+            "ic_std": 0.103305,
+            "ir": 0.0115,
+            "t_stat": 0.187,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 264,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_rsqr10",
+            "ic_mean": 0.000775,
+            "ic_std": 0.067941,
+            "ir": 0.0114,
+            "t_stat": 0.208,
+            "ic_positive_ratio": 0.509,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_133",
+            "ic_mean": 0.001234,
+            "ic_std": 0.111749,
+            "ir": 0.011,
+            "t_stat": 0.199,
+            "ic_positive_ratio": 0.5154,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_081",
+            "ic_mean": 0.000454,
+            "ic_std": 0.042082,
+            "ir": 0.0108,
+            "t_stat": 0.175,
+            "ic_positive_ratio": 0.4811,
+            "ic_count": 264,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_005",
+            "ic_mean": 0.0011,
+            "ic_std": 0.103093,
+            "ir": 0.0107,
+            "t_stat": 0.195,
+            "ic_positive_ratio": 0.497,
+            "ic_count": 334,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_054",
+            "ic_mean": 0.000994,
+            "ic_std": 0.092636,
+            "ir": 0.0107,
+            "t_stat": 0.196,
+            "ic_positive_ratio": 0.521,
+            "ic_count": 334,
+            "theme": [
+              "volatility",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_067",
+            "ic_mean": 0.00135,
+            "ic_std": 0.134278,
+            "ir": 0.0101,
+            "t_stat": 0.191,
+            "ic_positive_ratio": 0.5333,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_167",
+            "ic_mean": 0.000896,
+            "ic_std": 0.094438,
+            "ir": 0.0095,
+            "t_stat": 0.173,
+            "ic_positive_ratio": 0.5045,
+            "ic_count": 331,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_057",
+            "ic_mean": 0.001106,
+            "ic_std": 0.118914,
+            "ir": 0.0093,
+            "t_stat": 0.17,
+            "ic_positive_ratio": 0.5224,
+            "ic_count": 335,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_063",
+            "ic_mean": 0.00112,
+            "ic_std": 0.122461,
+            "ir": 0.0091,
+            "t_stat": 0.173,
+            "ic_positive_ratio": 0.5333,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_076",
+            "ic_mean": 0.000398,
+            "ic_std": 0.046796,
+            "ir": 0.0085,
+            "t_stat": 0.153,
+            "ic_positive_ratio": 0.5263,
+            "ic_count": 323,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_084",
+            "ic_mean": 0.000762,
+            "ic_std": 0.095048,
+            "ir": 0.008,
+            "t_stat": 0.15,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 348,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_143",
+            "ic_mean": 0.001523,
+            "ic_std": 0.19308,
+            "ir": 0.0079,
+            "t_stat": 0.15,
+            "ic_positive_ratio": 0.5167,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imin10",
+            "ic_mean": 0.000735,
+            "ic_std": 0.093211,
+            "ir": 0.0079,
+            "t_stat": 0.144,
+            "ic_positive_ratio": 0.503,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_180",
+            "ic_mean": 0.000418,
+            "ic_std": 0.060242,
+            "ir": 0.0069,
+            "t_stat": 0.115,
+            "ic_positive_ratio": 0.5199,
+            "ic_count": 277,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sumn20",
+            "ic_mean": 0.000792,
+            "ic_std": 0.126815,
+            "ir": 0.0062,
+            "t_stat": 0.112,
+            "ic_positive_ratio": 0.4985,
+            "ic_count": 323,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_kup",
+            "ic_mean": 0.000663,
+            "ic_std": 0.10945,
+            "ir": 0.0061,
+            "t_stat": 0.115,
+            "ic_positive_ratio": 0.4848,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_117",
+            "ic_mean": 0.000631,
+            "ic_std": 0.10597,
+            "ir": 0.006,
+            "t_stat": 0.105,
+            "ic_positive_ratio": 0.492,
+            "ic_count": 311,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_resi5",
+            "ic_mean": 0.000712,
+            "ic_std": 0.124112,
+            "ir": 0.0057,
+            "t_stat": 0.106,
+            "ic_positive_ratio": 0.5015,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_141",
+            "ic_mean": 0.000193,
+            "ic_std": 0.041527,
+            "ir": 0.0047,
+            "t_stat": 0.083,
+            "ic_positive_ratio": 0.4953,
+            "ic_count": 321,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_rsv20",
+            "ic_mean": 0.000542,
+            "ic_std": 0.122196,
+            "ir": 0.0044,
+            "t_stat": 0.08,
+            "ic_positive_ratio": 0.5154,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_035",
+            "ic_mean": 0.000444,
+            "ic_std": 0.105853,
+            "ir": 0.0042,
+            "t_stat": 0.074,
+            "ic_positive_ratio": 0.4936,
+            "ic_count": 312,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_053",
+            "ic_mean": 0.000369,
+            "ic_std": 0.098089,
+            "ir": 0.0038,
+            "t_stat": 0.071,
+            "ic_positive_ratio": 0.5254,
+            "ic_count": 354,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_075",
+            "ic_mean": 0.000292,
+            "ic_std": 0.089814,
+            "ir": 0.0033,
+            "t_stat": 0.061,
+            "ic_positive_ratio": 0.5057,
+            "ic_count": 348,
+            "theme": [
+              "sentiment",
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rank60",
+            "ic_mean": 0.000443,
+            "ic_std": 0.133301,
+            "ir": 0.0033,
+            "t_stat": 0.056,
+            "ic_positive_ratio": 0.5141,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_040",
+            "ic_mean": 0.000305,
+            "ic_std": 0.102113,
+            "ir": 0.003,
+            "t_stat": 0.053,
+            "ic_positive_ratio": 0.4937,
+            "ic_count": 318,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_rsv10",
+            "ic_mean": 0.000266,
+            "ic_std": 0.116222,
+            "ir": 0.0023,
+            "t_stat": 0.042,
+            "ic_positive_ratio": 0.5269,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_071",
+            "ic_mean": 0.000144,
+            "ic_std": 0.066066,
+            "ir": 0.0022,
+            "t_stat": 0.039,
+            "ic_positive_ratio": 0.4985,
+            "ic_count": 325,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_186",
+            "ic_mean": 0.000134,
+            "ic_std": 0.06363,
+            "ir": 0.0021,
+            "t_stat": 0.038,
+            "ic_positive_ratio": 0.4969,
+            "ic_count": 318,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vstd60",
+            "ic_mean": 0.000139,
+            "ic_std": 0.07002,
+            "ir": 0.002,
+            "t_stat": 0.033,
+            "ic_positive_ratio": 0.4824,
+            "ic_count": 284,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_099",
+            "ic_mean": 8e-05,
+            "ic_std": 0.051236,
+            "ir": 0.0016,
+            "t_stat": 0.025,
+            "ic_positive_ratio": 0.537,
+            "ic_count": 257,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_078",
+            "ic_mean": 0.00018,
+            "ic_std": 0.114649,
+            "ir": 0.0016,
+            "t_stat": 0.028,
+            "ic_positive_ratio": 0.5234,
+            "ic_count": 321,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_123",
+            "ic_mean": 8e-05,
+            "ic_std": 0.051236,
+            "ir": 0.0016,
+            "t_stat": 0.025,
+            "ic_positive_ratio": 0.537,
+            "ic_count": 257,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_055",
+            "ic_mean": 0.000132,
+            "ic_std": 0.113609,
+            "ir": 0.0012,
+            "t_stat": 0.021,
+            "ic_positive_ratio": 0.4892,
+            "ic_count": 323,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_066",
+            "ic_mean": 0.000103,
+            "ic_std": 0.124427,
+            "ir": 0.0008,
+            "t_stat": 0.015,
+            "ic_positive_ratio": 0.497,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_resi60",
+            "ic_mean": 0.000117,
+            "ic_std": 0.137532,
+            "ir": 0.0008,
+            "t_stat": 0.014,
+            "ic_positive_ratio": 0.5423,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_091",
+            "ic_mean": -5.1e-05,
+            "ic_std": 0.080967,
+            "ir": -0.0006,
+            "t_stat": -0.011,
+            "ic_positive_ratio": 0.5097,
+            "ic_count": 310,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_065",
+            "ic_mean": -0.000103,
+            "ic_std": 0.124427,
+            "ir": -0.0008,
+            "t_stat": -0.015,
+            "ic_positive_ratio": 0.503,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_ma60",
+            "ic_mean": -0.000117,
+            "ic_std": 0.137532,
+            "ir": -0.0008,
+            "t_stat": -0.014,
+            "ic_positive_ratio": 0.4577,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rank5",
+            "ic_mean": -8.8e-05,
+            "ic_std": 0.113277,
+            "ir": -0.0008,
+            "t_stat": -0.014,
+            "ic_positive_ratio": 0.4897,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rank10",
+            "ic_mean": -0.000251,
+            "ic_std": 0.114943,
+            "ir": -0.0022,
+            "t_stat": -0.04,
+            "ic_positive_ratio": 0.509,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_144",
+            "ic_mean": -0.000306,
+            "ic_std": 0.124036,
+            "ir": -0.0025,
+            "t_stat": -0.044,
+            "ic_positive_ratio": 0.4737,
+            "ic_count": 323,
+            "theme": [
+              "liquidity"
+            ]
+          },
+          {
+            "id": "academic_cma",
+            "ic_mean": -0.000162,
+            "ic_std": 0.048755,
+            "ir": -0.0033,
+            "t_stat": -0.05,
+            "ic_positive_ratio": 0.4688,
+            "ic_count": 224,
+            "theme": [
+              "quality"
+            ]
+          },
+          {
+            "id": "gtja191_162",
+            "ic_mean": -0.00036,
+            "ic_std": 0.109996,
+            "ir": -0.0033,
+            "t_stat": -0.061,
+            "ic_positive_ratio": 0.4958,
+            "ic_count": 353,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_062",
+            "ic_mean": -0.000241,
+            "ic_std": 0.053097,
+            "ir": -0.0045,
+            "t_stat": -0.078,
+            "ic_positive_ratio": 0.5102,
+            "ic_count": 294,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_096",
+            "ic_mean": -0.000589,
+            "ic_std": 0.121057,
+            "ir": -0.0049,
+            "t_stat": -0.089,
+            "ic_positive_ratio": 0.4985,
+            "ic_count": 335,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cord60",
+            "ic_mean": -0.000464,
+            "ic_std": 0.08936,
+            "ir": -0.0052,
+            "t_stat": -0.087,
+            "ic_positive_ratio": 0.523,
+            "ic_count": 283,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_079",
+            "ic_mean": -0.000707,
+            "ic_std": 0.128108,
+            "ir": -0.0055,
+            "t_stat": -0.105,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_ma5",
+            "ic_mean": -0.000712,
+            "ic_std": 0.124112,
+            "ir": -0.0057,
+            "t_stat": -0.106,
+            "ic_positive_ratio": 0.4985,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntn30",
+            "ic_mean": -0.000623,
+            "ic_std": 0.102681,
+            "ir": -0.0061,
+            "t_stat": -0.112,
+            "ic_positive_ratio": 0.4854,
+            "ic_count": 342,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sumd20",
+            "ic_mean": -0.000792,
+            "ic_std": 0.126815,
+            "ir": -0.0062,
+            "t_stat": -0.112,
+            "ic_positive_ratio": 0.5015,
+            "ic_count": 323,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sump20",
+            "ic_mean": -0.000792,
+            "ic_std": 0.126815,
+            "ir": -0.0062,
+            "t_stat": -0.112,
+            "ic_positive_ratio": 0.5015,
+            "ic_count": 323,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_qtlu60",
+            "ic_mean": -0.000836,
+            "ic_std": 0.132884,
+            "ir": -0.0063,
+            "t_stat": -0.106,
+            "ic_positive_ratio": 0.4859,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_190",
+            "ic_mean": -0.00049,
+            "ic_std": 0.076513,
+            "ir": -0.0064,
+            "t_stat": -0.112,
+            "ic_positive_ratio": 0.4885,
+            "ic_count": 305,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "academic_illiq",
+            "ic_mean": -0.000802,
+            "ic_std": 0.123209,
+            "ir": -0.0065,
+            "t_stat": -0.117,
+            "ic_positive_ratio": 0.472,
+            "ic_count": 322,
+            "theme": [
+              "liquidity"
+            ]
+          },
+          {
+            "id": "gtja191_094",
+            "ic_mean": -0.000727,
+            "ic_std": 0.095548,
+            "ir": -0.0076,
+            "t_stat": -0.141,
+            "ic_positive_ratio": 0.4795,
+            "ic_count": 342,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_rsv30",
+            "ic_mean": -0.001067,
+            "ic_std": 0.127808,
+            "ir": -0.0083,
+            "t_stat": -0.148,
+            "ic_positive_ratio": 0.4968,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_018",
+            "ic_mean": -0.001082,
+            "ic_std": 0.127578,
+            "ir": -0.0085,
+            "t_stat": -0.16,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_019",
+            "ic_mean": -0.001081,
+            "ic_std": 0.127582,
+            "ir": -0.0085,
+            "t_stat": -0.16,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_060",
+            "ic_mean": -0.000788,
+            "ic_std": 0.092326,
+            "ir": -0.0085,
+            "t_stat": -0.154,
+            "ic_positive_ratio": 0.5093,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_beta5",
+            "ic_mean": -0.001082,
+            "ic_std": 0.127578,
+            "ir": -0.0085,
+            "t_stat": -0.16,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_roc5",
+            "ic_mean": -0.001082,
+            "ic_std": 0.127578,
+            "ir": -0.0085,
+            "t_stat": -0.16,
+            "ic_positive_ratio": 0.5294,
+            "ic_count": 357,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_026",
+            "ic_mean": -0.000966,
+            "ic_std": 0.105332,
+            "ir": -0.0092,
+            "t_stat": -0.161,
+            "ic_positive_ratio": 0.4887,
+            "ic_count": 309,
+            "theme": [
+              "momentum",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_074",
+            "ic_mean": -0.000482,
+            "ic_std": 0.052368,
+            "ir": -0.0092,
+            "t_stat": -0.164,
+            "ic_positive_ratio": 0.5141,
+            "ic_count": 319,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_069",
+            "ic_mean": -0.001215,
+            "ic_std": 0.111193,
+            "ir": -0.0109,
+            "t_stat": -0.196,
+            "ic_positive_ratio": 0.5325,
+            "ic_count": 323,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_cord5",
+            "ic_mean": -0.000737,
+            "ic_std": 0.065731,
+            "ir": -0.0112,
+            "t_stat": -0.206,
+            "ic_positive_ratio": 0.4822,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_imxd20",
+            "ic_mean": -0.001249,
+            "ic_std": 0.111719,
+            "ir": -0.0112,
+            "t_stat": -0.201,
+            "ic_positive_ratio": 0.4815,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_max10",
+            "ic_mean": -0.001515,
+            "ic_std": 0.13525,
+            "ir": -0.0112,
+            "t_stat": -0.205,
+            "ic_positive_ratio": 0.497,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_035",
+            "ic_mean": -0.000851,
+            "ic_std": 0.075348,
+            "ir": -0.0113,
+            "t_stat": -0.202,
+            "ic_positive_ratio": 0.4704,
+            "ic_count": 321,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_imin20",
+            "ic_mean": -0.001251,
+            "ic_std": 0.101763,
+            "ir": -0.0123,
+            "t_stat": -0.221,
+            "ic_positive_ratio": 0.4969,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_172",
+            "ic_mean": -0.000811,
+            "ic_std": 0.065169,
+            "ir": -0.0124,
+            "t_stat": -0.224,
+            "ic_positive_ratio": 0.4846,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_116",
+            "ic_mean": -0.001418,
+            "ic_std": 0.112132,
+            "ir": -0.0126,
+            "t_stat": -0.228,
+            "ic_positive_ratio": 0.5031,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imxd10",
+            "ic_mean": -0.001405,
+            "ic_std": 0.105206,
+            "ir": -0.0134,
+            "t_stat": -0.244,
+            "ic_positive_ratio": 0.503,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_020",
+            "ic_mean": -0.001723,
+            "ic_std": 0.12681,
+            "ir": -0.0136,
+            "t_stat": -0.256,
+            "ic_positive_ratio": 0.5197,
+            "ic_count": 356,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_127",
+            "ic_mean": -0.001932,
+            "ic_std": 0.142181,
+            "ir": -0.0136,
+            "t_stat": -0.243,
+            "ic_positive_ratio": 0.486,
+            "ic_count": 321,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_qtlu5",
+            "ic_mean": -0.001718,
+            "ic_std": 0.124776,
+            "ir": -0.0138,
+            "t_stat": -0.254,
+            "ic_positive_ratio": 0.4838,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_021",
+            "ic_mean": -0.001575,
+            "ic_std": 0.110674,
+            "ir": -0.0142,
+            "t_stat": -0.26,
+            "ic_positive_ratio": 0.5195,
+            "ic_count": 333,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_025",
+            "ic_mean": -0.001675,
+            "ic_std": 0.114547,
+            "ir": -0.0146,
+            "t_stat": -0.26,
+            "ic_positive_ratio": 0.4873,
+            "ic_count": 316,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_019",
+            "ic_mean": -0.001447,
+            "ic_std": 0.09819,
+            "ir": -0.0147,
+            "t_stat": -0.162,
+            "ic_positive_ratio": 0.4959,
+            "ic_count": 121,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_118",
+            "ic_mean": -0.001603,
+            "ic_std": 0.106707,
+            "ir": -0.015,
+            "t_stat": -0.27,
+            "ic_positive_ratio": 0.5031,
+            "ic_count": 324,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "academic_smb",
+            "ic_mean": -0.001387,
+            "ic_std": 0.089589,
+            "ir": -0.0155,
+            "t_stat": -0.261,
+            "ic_positive_ratio": 0.4577,
+            "ic_count": 284,
+            "theme": [
+              "quality"
+            ]
+          },
+          {
+            "id": "qlib158_rank20",
+            "ic_mean": -0.001883,
+            "ic_std": 0.118516,
+            "ir": -0.0159,
+            "t_stat": -0.286,
+            "ic_positive_ratio": 0.5154,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_max20",
+            "ic_mean": -0.002194,
+            "ic_std": 0.137351,
+            "ir": -0.016,
+            "t_stat": -0.288,
+            "ic_positive_ratio": 0.4969,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_147",
+            "ic_mean": -0.001823,
+            "ic_std": 0.109844,
+            "ir": -0.0166,
+            "t_stat": -0.297,
+            "ic_positive_ratio": 0.4891,
+            "ic_count": 321,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_klow2",
+            "ic_mean": -0.001362,
+            "ic_std": 0.078795,
+            "ir": -0.0173,
+            "t_stat": -0.328,
+            "ic_positive_ratio": 0.4986,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_rank30",
+            "ic_mean": -0.002165,
+            "ic_std": 0.124322,
+            "ir": -0.0174,
+            "t_stat": -0.309,
+            "ic_positive_ratio": 0.5032,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_128",
+            "ic_mean": -0.001918,
+            "ic_std": 0.104323,
+            "ir": -0.0184,
+            "t_stat": -0.345,
+            "ic_positive_ratio": 0.517,
+            "ic_count": 352,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_029",
+            "ic_mean": -0.002324,
+            "ic_std": 0.120521,
+            "ir": -0.0193,
+            "t_stat": -0.364,
+            "ic_positive_ratio": 0.5225,
+            "ic_count": 356,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_resi10",
+            "ic_mean": -0.002362,
+            "ic_std": 0.122258,
+            "ir": -0.0193,
+            "t_stat": -0.353,
+            "ic_positive_ratio": 0.515,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_max30",
+            "ic_mean": -0.002767,
+            "ic_std": 0.139102,
+            "ir": -0.0199,
+            "t_stat": -0.352,
+            "ic_positive_ratio": 0.4904,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_009",
+            "ic_mean": -0.002026,
+            "ic_std": 0.097313,
+            "ir": -0.0208,
+            "t_stat": -0.395,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 360,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_sumd30",
+            "ic_mean": -0.002687,
+            "ic_std": 0.129479,
+            "ir": -0.0208,
+            "t_stat": -0.367,
+            "ic_positive_ratio": 0.4696,
+            "ic_count": 313,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sump30",
+            "ic_mean": -0.002687,
+            "ic_std": 0.129479,
+            "ir": -0.0208,
+            "t_stat": -0.367,
+            "ic_positive_ratio": 0.4696,
+            "ic_count": 313,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_resi20",
+            "ic_mean": -0.002582,
+            "ic_std": 0.123702,
+            "ir": -0.0209,
+            "t_stat": -0.376,
+            "ic_positive_ratio": 0.5185,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_sumd10",
+            "ic_mean": -0.002542,
+            "ic_std": 0.117531,
+            "ir": -0.0216,
+            "t_stat": -0.395,
+            "ic_positive_ratio": 0.5045,
+            "ic_count": 333,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_sump10",
+            "ic_mean": -0.002542,
+            "ic_std": 0.117531,
+            "ir": -0.0216,
+            "t_stat": -0.395,
+            "ic_positive_ratio": 0.5045,
+            "ic_count": 333,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_071",
+            "ic_mean": -0.002722,
+            "ic_std": 0.124559,
+            "ir": -0.0219,
+            "t_stat": -0.391,
+            "ic_positive_ratio": 0.5031,
+            "ic_count": 320,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_052",
+            "ic_mean": -0.00286,
+            "ic_std": 0.126917,
+            "ir": -0.0225,
+            "t_stat": -0.401,
+            "ic_positive_ratio": 0.489,
+            "ic_count": 317,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "alpha101_031",
+            "ic_mean": -0.001684,
+            "ic_std": 0.072874,
+            "ir": -0.0231,
+            "t_stat": -0.409,
+            "ic_positive_ratio": 0.5016,
+            "ic_count": 313,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imax30",
+            "ic_mean": -0.002434,
+            "ic_std": 0.103838,
+            "ir": -0.0234,
+            "t_stat": -0.415,
+            "ic_positive_ratio": 0.5064,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_145",
+            "ic_mean": -0.001253,
+            "ic_std": 0.05274,
+            "ir": -0.0238,
+            "t_stat": -0.424,
+            "ic_positive_ratio": 0.4843,
+            "ic_count": 318,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_119",
+            "ic_mean": -0.001096,
+            "ic_std": 0.04571,
+            "ir": -0.024,
+            "t_stat": -0.407,
+            "ic_positive_ratio": 0.5104,
+            "ic_count": 288,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_110",
+            "ic_mean": -0.002801,
+            "ic_std": 0.115922,
+            "ir": -0.0242,
+            "t_stat": -0.434,
+            "ic_positive_ratio": 0.4954,
+            "ic_count": 323,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_125",
+            "ic_mean": -0.001971,
+            "ic_std": 0.08101,
+            "ir": -0.0243,
+            "t_stat": -0.368,
+            "ic_positive_ratio": 0.5022,
+            "ic_count": 229,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_036",
+            "ic_mean": -0.001018,
+            "ic_std": 0.041624,
+            "ir": -0.0245,
+            "t_stat": -0.449,
+            "ic_positive_ratio": 0.4926,
+            "ic_count": 337,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_151",
+            "ic_mean": -0.003274,
+            "ic_std": 0.13345,
+            "ir": -0.0245,
+            "t_stat": -0.457,
+            "ic_positive_ratio": 0.5216,
+            "ic_count": 347,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imax20",
+            "ic_mean": -0.002553,
+            "ic_std": 0.10025,
+            "ir": -0.0255,
+            "t_stat": -0.458,
+            "ic_positive_ratio": 0.4846,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_044",
+            "ic_mean": -0.002122,
+            "ic_std": 0.082011,
+            "ir": -0.0259,
+            "t_stat": -0.461,
+            "ic_positive_ratio": 0.5079,
+            "ic_count": 317,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_047",
+            "ic_mean": -0.003264,
+            "ic_std": 0.12485,
+            "ir": -0.0261,
+            "t_stat": -0.481,
+            "ic_positive_ratio": 0.4763,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_048",
+            "ic_mean": -0.002431,
+            "ic_std": 0.090505,
+            "ir": -0.0269,
+            "t_stat": -0.484,
+            "ic_positive_ratio": 0.466,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntn10",
+            "ic_mean": -0.002594,
+            "ic_std": 0.095889,
+            "ir": -0.0271,
+            "t_stat": -0.51,
+            "ic_positive_ratio": 0.4704,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_031",
+            "ic_mean": -0.003324,
+            "ic_std": 0.121324,
+            "ir": -0.0274,
+            "t_stat": -0.499,
+            "ic_positive_ratio": 0.512,
+            "ic_count": 332,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_059",
+            "ic_mean": -0.003093,
+            "ic_std": 0.112239,
+            "ir": -0.0276,
+            "t_stat": -0.514,
+            "ic_positive_ratio": 0.4885,
+            "ic_count": 348,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_074",
+            "ic_mean": -0.001129,
+            "ic_std": 0.04074,
+            "ir": -0.0277,
+            "t_stat": -0.45,
+            "ic_positive_ratio": 0.4432,
+            "ic_count": 264,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_033",
+            "ic_mean": -0.002723,
+            "ic_std": 0.097552,
+            "ir": -0.0279,
+            "t_stat": -0.508,
+            "ic_positive_ratio": 0.4894,
+            "ic_count": 331,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_098",
+            "ic_mean": -0.001265,
+            "ic_std": 0.044667,
+            "ir": -0.0283,
+            "t_stat": -0.481,
+            "ic_positive_ratio": 0.4653,
+            "ic_count": 288,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_132",
+            "ic_mean": -0.002582,
+            "ic_std": 0.09136,
+            "ir": -0.0283,
+            "t_stat": -0.509,
+            "ic_positive_ratio": 0.537,
+            "ic_count": 324,
+            "theme": [
+              "liquidity"
+            ]
+          },
+          {
+            "id": "qlib158_cntn20",
+            "ic_mean": -0.002934,
+            "ic_std": 0.103224,
+            "ir": -0.0284,
+            "t_stat": -0.53,
+            "ic_positive_ratio": 0.4741,
+            "ic_count": 348,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_124",
+            "ic_mean": -0.003079,
+            "ic_std": 0.107669,
+            "ir": -0.0286,
+            "t_stat": -0.506,
+            "ic_positive_ratio": 0.492,
+            "ic_count": 313,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_022",
+            "ic_mean": -0.001492,
+            "ic_std": 0.051878,
+            "ir": -0.0288,
+            "t_stat": -0.518,
+            "ic_positive_ratio": 0.5123,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_104",
+            "ic_mean": -0.001492,
+            "ic_std": 0.051878,
+            "ir": -0.0288,
+            "t_stat": -0.518,
+            "ic_positive_ratio": 0.5123,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_094",
+            "ic_mean": -0.002751,
+            "ic_std": 0.092913,
+            "ir": -0.0296,
+            "t_stat": -0.479,
+            "ic_positive_ratio": 0.4656,
+            "ic_count": 262,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_max5",
+            "ic_mean": -0.003982,
+            "ic_std": 0.134523,
+            "ir": -0.0296,
+            "t_stat": -0.545,
+            "ic_positive_ratio": 0.4749,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vstd30",
+            "ic_mean": -0.00179,
+            "ic_std": 0.059294,
+            "ir": -0.0302,
+            "t_stat": -0.535,
+            "ic_positive_ratio": 0.4968,
+            "ic_count": 314,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_181",
+            "ic_mean": -0.003709,
+            "ic_std": 0.120801,
+            "ir": -0.0307,
+            "t_stat": -0.535,
+            "ic_positive_ratio": 0.5033,
+            "ic_count": 304,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_164",
+            "ic_mean": -0.002197,
+            "ic_std": 0.069259,
+            "ir": -0.0317,
+            "t_stat": -0.597,
+            "ic_positive_ratio": 0.4492,
+            "ic_count": 354,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_045",
+            "ic_mean": -0.002977,
+            "ic_std": 0.092175,
+            "ir": -0.0323,
+            "t_stat": -0.559,
+            "ic_positive_ratio": 0.51,
+            "ic_count": 300,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_084",
+            "ic_mean": -0.003309,
+            "ic_std": 0.102242,
+            "ir": -0.0324,
+            "t_stat": -0.569,
+            "ic_positive_ratio": 0.4919,
+            "ic_count": 309,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imax10",
+            "ic_mean": -0.003135,
+            "ic_std": 0.096819,
+            "ir": -0.0324,
+            "t_stat": -0.592,
+            "ic_positive_ratio": 0.494,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_158",
+            "ic_mean": -0.005097,
+            "ic_std": 0.153228,
+            "ir": -0.0333,
+            "t_stat": -0.632,
+            "ic_positive_ratio": 0.482,
+            "ic_count": 361,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_166",
+            "ic_mean": -0.003324,
+            "ic_std": 0.099316,
+            "ir": -0.0335,
+            "t_stat": -0.584,
+            "ic_positive_ratio": 0.4704,
+            "ic_count": 304,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_klen",
+            "ic_mean": -0.005132,
+            "ic_std": 0.153178,
+            "ir": -0.0335,
+            "t_stat": -0.637,
+            "ic_positive_ratio": 0.482,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_resi30",
+            "ic_mean": -0.004346,
+            "ic_std": 0.126364,
+            "ir": -0.0344,
+            "t_stat": -0.609,
+            "ic_positive_ratio": 0.4777,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_030",
+            "ic_mean": -0.005585,
+            "ic_std": 0.159033,
+            "ir": -0.0351,
+            "t_stat": -0.631,
+            "ic_positive_ratio": 0.483,
+            "ic_count": 323,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_cord20",
+            "ic_mean": -0.002571,
+            "ic_std": 0.073052,
+            "ir": -0.0352,
+            "t_stat": -0.633,
+            "ic_positive_ratio": 0.4892,
+            "ic_count": 323,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_max60",
+            "ic_mean": -0.005159,
+            "ic_std": 0.145635,
+            "ir": -0.0354,
+            "t_stat": -0.597,
+            "ic_positive_ratio": 0.4542,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imxd30",
+            "ic_mean": -0.004137,
+            "ic_std": 0.116402,
+            "ir": -0.0355,
+            "t_stat": -0.63,
+            "ic_positive_ratio": 0.4809,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_024",
+            "ic_mean": -0.00422,
+            "ic_std": 0.118363,
+            "ir": -0.0357,
+            "t_stat": -0.675,
+            "ic_positive_ratio": 0.4972,
+            "ic_count": 358,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_041",
+            "ic_mean": -0.003674,
+            "ic_std": 0.098908,
+            "ir": -0.0371,
+            "t_stat": -0.681,
+            "ic_positive_ratio": 0.4911,
+            "ic_count": 336,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_106",
+            "ic_mean": -0.004456,
+            "ic_std": 0.119892,
+            "ir": -0.0372,
+            "t_stat": -0.687,
+            "ic_positive_ratio": 0.4912,
+            "ic_count": 342,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cord30",
+            "ic_mean": -0.002941,
+            "ic_std": 0.077705,
+            "ir": -0.0378,
+            "t_stat": -0.67,
+            "ic_positive_ratio": 0.492,
+            "ic_count": 313,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_072",
+            "ic_mean": -0.004992,
+            "ic_std": 0.130953,
+            "ir": -0.0381,
+            "t_stat": -0.701,
+            "ic_positive_ratio": 0.4763,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_089",
+            "ic_mean": -0.004137,
+            "ic_std": 0.107461,
+            "ir": -0.0385,
+            "t_stat": -0.731,
+            "ic_positive_ratio": 0.4806,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_std10",
+            "ic_mean": -0.005068,
+            "ic_std": 0.130401,
+            "ir": -0.0389,
+            "t_stat": -0.71,
+            "ic_positive_ratio": 0.4731,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_klow",
+            "ic_mean": -0.00404,
+            "ic_std": 0.103643,
+            "ir": -0.039,
+            "t_stat": -0.741,
+            "ic_positive_ratio": 0.4571,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_130",
+            "ic_mean": -0.001939,
+            "ic_std": 0.048631,
+            "ir": -0.0399,
+            "t_stat": -0.676,
+            "ic_positive_ratio": 0.4913,
+            "ic_count": 287,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_101",
+            "ic_mean": -0.001643,
+            "ic_std": 0.039959,
+            "ir": -0.0411,
+            "t_stat": -0.668,
+            "ic_positive_ratio": 0.4735,
+            "ic_count": 264,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_112",
+            "ic_mean": -0.005008,
+            "ic_std": 0.119745,
+            "ir": -0.0418,
+            "t_stat": -0.787,
+            "ic_positive_ratio": 0.4887,
+            "ic_count": 354,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_179",
+            "ic_mean": -0.002151,
+            "ic_std": 0.050824,
+            "ir": -0.0423,
+            "t_stat": -0.712,
+            "ic_positive_ratio": 0.477,
+            "ic_count": 283,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_030",
+            "ic_mean": -0.003996,
+            "ic_std": 0.088719,
+            "ir": -0.045,
+            "t_stat": -0.811,
+            "ic_positive_ratio": 0.4722,
+            "ic_count": 324,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_cord10",
+            "ic_mean": -0.003277,
+            "ic_std": 0.072159,
+            "ir": -0.0454,
+            "t_stat": -0.829,
+            "ic_positive_ratio": 0.4805,
+            "ic_count": 333,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_092",
+            "ic_mean": -0.002965,
+            "ic_std": 0.064708,
+            "ir": -0.0458,
+            "t_stat": -0.772,
+            "ic_positive_ratio": 0.4507,
+            "ic_count": 284,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_101",
+            "ic_mean": -0.004972,
+            "ic_std": 0.108006,
+            "ir": -0.046,
+            "t_stat": -0.875,
+            "ic_positive_ratio": 0.4321,
+            "ic_count": 361,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_kmid2",
+            "ic_mean": -0.004963,
+            "ic_std": 0.107994,
+            "ir": -0.046,
+            "t_stat": -0.873,
+            "ic_positive_ratio": 0.4404,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_051",
+            "ic_mean": -0.005471,
+            "ic_std": 0.117131,
+            "ir": -0.0467,
+            "t_stat": -0.879,
+            "ic_positive_ratio": 0.4718,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_050",
+            "ic_mean": -0.005471,
+            "ic_std": 0.117131,
+            "ir": -0.0467,
+            "t_stat": -0.879,
+            "ic_positive_ratio": 0.4718,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_007",
+            "ic_mean": -0.00402,
+            "ic_std": 0.084758,
+            "ir": -0.0474,
+            "t_stat": -0.88,
+            "ic_positive_ratio": 0.4535,
+            "ic_count": 344,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_008",
+            "ic_mean": -0.005112,
+            "ic_std": 0.107731,
+            "ir": -0.0475,
+            "t_stat": -0.893,
+            "ic_positive_ratio": 0.4689,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_135",
+            "ic_mean": -0.006585,
+            "ic_std": 0.13831,
+            "ir": -0.0476,
+            "t_stat": -0.887,
+            "ic_positive_ratio": 0.5072,
+            "ic_count": 347,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_169",
+            "ic_mean": -0.004792,
+            "ic_std": 0.100513,
+            "ir": -0.0477,
+            "t_stat": -0.883,
+            "ic_positive_ratio": 0.4548,
+            "ic_count": 343,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_017",
+            "ic_mean": -0.003662,
+            "ic_std": 0.075558,
+            "ir": -0.0485,
+            "t_stat": -0.879,
+            "ic_positive_ratio": 0.4711,
+            "ic_count": 329,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_131",
+            "ic_mean": -0.004582,
+            "ic_std": 0.09456,
+            "ir": -0.0485,
+            "t_stat": -0.781,
+            "ic_positive_ratio": 0.4769,
+            "ic_count": 260,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_137",
+            "ic_mean": -0.005592,
+            "ic_std": 0.11485,
+            "ir": -0.0487,
+            "t_stat": -0.917,
+            "ic_positive_ratio": 0.4704,
+            "ic_count": 355,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_068",
+            "ic_mean": -0.004848,
+            "ic_std": 0.099321,
+            "ir": -0.0488,
+            "t_stat": -0.926,
+            "ic_positive_ratio": 0.4833,
+            "ic_count": 360,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_std20",
+            "ic_mean": -0.006383,
+            "ic_std": 0.130844,
+            "ir": -0.0488,
+            "t_stat": -0.878,
+            "ic_positive_ratio": 0.4846,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_027",
+            "ic_mean": -0.00597,
+            "ic_std": 0.119235,
+            "ir": -0.0501,
+            "t_stat": -0.904,
+            "ic_positive_ratio": 0.4632,
+            "ic_count": 326,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_088",
+            "ic_mean": -0.006387,
+            "ic_std": 0.125999,
+            "ir": -0.0507,
+            "t_stat": -0.938,
+            "ic_positive_ratio": 0.4825,
+            "ic_count": 342,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_beta20",
+            "ic_mean": -0.006387,
+            "ic_std": 0.125999,
+            "ir": -0.0507,
+            "t_stat": -0.938,
+            "ic_positive_ratio": 0.4825,
+            "ic_count": 342,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_roc20",
+            "ic_mean": -0.006387,
+            "ic_std": 0.125999,
+            "ir": -0.0507,
+            "t_stat": -0.938,
+            "ic_positive_ratio": 0.4825,
+            "ic_count": 342,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_011",
+            "ic_mean": -0.003588,
+            "ic_std": 0.07016,
+            "ir": -0.0511,
+            "t_stat": -0.948,
+            "ic_positive_ratio": 0.4709,
+            "ic_count": 344,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_082",
+            "ic_mean": -0.007016,
+            "ic_std": 0.135913,
+            "ir": -0.0516,
+            "t_stat": -0.949,
+            "ic_positive_ratio": 0.4822,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_ksft",
+            "ic_mean": -0.005763,
+            "ic_std": 0.1107,
+            "ir": -0.0521,
+            "t_stat": -0.989,
+            "ic_positive_ratio": 0.4958,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "academic_bab",
+            "ic_mean": -0.010234,
+            "ic_std": 0.195292,
+            "ir": -0.0524,
+            "t_stat": -0.572,
+            "ic_positive_ratio": 0.4622,
+            "ic_count": 119,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_sumn5",
+            "ic_mean": -0.006346,
+            "ic_std": 0.118992,
+            "ir": -0.0533,
+            "t_stat": -0.98,
+            "ic_positive_ratio": 0.4941,
+            "ic_count": 338,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_085",
+            "ic_mean": -0.003262,
+            "ic_std": 0.060526,
+            "ir": -0.0539,
+            "t_stat": -0.941,
+            "ic_positive_ratio": 0.4623,
+            "ic_count": 305,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_ksft2",
+            "ic_mean": -0.005483,
+            "ic_std": 0.101202,
+            "ir": -0.0542,
+            "t_stat": -1.029,
+            "ic_positive_ratio": 0.4848,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_006",
+            "ic_mean": -0.005357,
+            "ic_std": 0.098529,
+            "ir": -0.0544,
+            "t_stat": -1.023,
+            "ic_positive_ratio": 0.4605,
+            "ic_count": 354,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_kmid",
+            "ic_mean": -0.00645,
+            "ic_std": 0.115498,
+            "ir": -0.0558,
+            "t_stat": -1.061,
+            "ic_positive_ratio": 0.4709,
+            "ic_count": 361,
+            "theme": [
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_std30",
+            "ic_mean": -0.007134,
+            "ic_std": 0.12752,
+            "ir": -0.0559,
+            "t_stat": -0.991,
+            "ic_positive_ratio": 0.4904,
+            "ic_count": 314,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_176",
+            "ic_mean": -0.002061,
+            "ic_std": 0.036734,
+            "ir": -0.0561,
+            "t_stat": -1.015,
+            "ic_positive_ratio": 0.4709,
+            "ic_count": 327,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_188",
+            "ic_mean": -0.003868,
+            "ic_std": 0.068819,
+            "ir": -0.0562,
+            "t_stat": -1.066,
+            "ic_positive_ratio": 0.4806,
+            "ic_count": 360,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vstd10",
+            "ic_mean": -0.002831,
+            "ic_std": 0.050373,
+            "ir": -0.0562,
+            "t_stat": -1.027,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_012",
+            "ic_mean": -0.006881,
+            "ic_std": 0.121718,
+            "ir": -0.0565,
+            "t_stat": -1.033,
+            "ic_positive_ratio": 0.4551,
+            "ic_count": 334,
+            "theme": [
+              "reversal",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "gtja191_159",
+            "ic_mean": -0.009877,
+            "ic_std": 0.174909,
+            "ir": -0.0565,
+            "t_stat": -1.009,
+            "ic_positive_ratio": 0.489,
+            "ic_count": 319,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_sumn60",
+            "ic_mean": -0.00857,
+            "ic_std": 0.150542,
+            "ir": -0.0569,
+            "t_stat": -0.958,
+            "ic_positive_ratio": 0.4488,
+            "ic_count": 283,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "qlib158_vsumd10",
+            "ic_mean": -0.003019,
+            "ic_std": 0.052914,
+            "ir": -0.0571,
+            "t_stat": -1.041,
+            "ic_positive_ratio": 0.4775,
+            "ic_count": 333,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsump10",
+            "ic_mean": -0.003019,
+            "ic_std": 0.052914,
+            "ir": -0.0571,
+            "t_stat": -1.041,
+            "ic_positive_ratio": 0.4775,
+            "ic_count": 333,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_corr10",
+            "ic_mean": -0.003794,
+            "ic_std": 0.065938,
+            "ir": -0.0575,
+            "t_stat": -1.052,
+            "ic_positive_ratio": 0.4731,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "alpha101_096",
+            "ic_mean": -0.002022,
+            "ic_std": 0.034734,
+            "ir": -0.0582,
+            "t_stat": -1.058,
+            "ic_positive_ratio": 0.4788,
+            "ic_count": 330,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_023",
+            "ic_mean": -0.00488,
+            "ic_std": 0.083032,
+            "ir": -0.0588,
+            "t_stat": -1.058,
+            "ic_positive_ratio": 0.463,
+            "ic_count": 324,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_038",
+            "ic_mean": -0.00488,
+            "ic_std": 0.083032,
+            "ir": -0.0588,
+            "t_stat": -1.058,
+            "ic_positive_ratio": 0.463,
+            "ic_count": 324,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_047",
+            "ic_mean": -0.006614,
+            "ic_std": 0.112108,
+            "ir": -0.059,
+            "t_stat": -1.062,
+            "ic_positive_ratio": 0.463,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_170",
+            "ic_mean": -0.006624,
+            "ic_std": 0.112218,
+            "ir": -0.059,
+            "t_stat": -1.063,
+            "ic_positive_ratio": 0.463,
+            "ic_count": 324,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_027",
+            "ic_mean": -0.002066,
+            "ic_std": 0.034589,
+            "ir": -0.0597,
+            "t_stat": -1.097,
+            "ic_positive_ratio": 0.4659,
+            "ic_count": 337,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_beta10",
+            "ic_mean": -0.007195,
+            "ic_std": 0.119229,
+            "ir": -0.0603,
+            "t_stat": -1.129,
+            "ic_positive_ratio": 0.4971,
+            "ic_count": 350,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_roc10",
+            "ic_mean": -0.007195,
+            "ic_std": 0.119229,
+            "ir": -0.0603,
+            "t_stat": -1.129,
+            "ic_positive_ratio": 0.4971,
+            "ic_count": 350,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_std60",
+            "ic_mean": -0.008167,
+            "ic_std": 0.132578,
+            "ir": -0.0616,
+            "t_stat": -1.038,
+            "ic_positive_ratio": 0.4824,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_corr5",
+            "ic_mean": -0.003898,
+            "ic_std": 0.062735,
+            "ir": -0.0621,
+            "t_stat": -1.144,
+            "ic_positive_ratio": 0.4425,
+            "ic_count": 339,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_beta30",
+            "ic_mean": -0.008029,
+            "ic_std": 0.128204,
+            "ir": -0.0626,
+            "t_stat": -1.148,
+            "ic_positive_ratio": 0.4821,
+            "ic_count": 336,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_roc30",
+            "ic_mean": -0.008029,
+            "ic_std": 0.128204,
+            "ir": -0.0626,
+            "t_stat": -1.148,
+            "ic_positive_ratio": 0.4821,
+            "ic_count": 336,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_wvma60",
+            "ic_mean": -0.005071,
+            "ic_std": 0.080731,
+            "ir": -0.0628,
+            "t_stat": -1.057,
+            "ic_positive_ratio": 0.4629,
+            "ic_count": 283,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_std5",
+            "ic_mean": -0.008031,
+            "ic_std": 0.12616,
+            "ir": -0.0637,
+            "t_stat": -1.172,
+            "ic_positive_ratio": 0.472,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_043",
+            "ic_mean": -0.005786,
+            "ic_std": 0.089892,
+            "ir": -0.0644,
+            "t_stat": -1.124,
+            "ic_positive_ratio": 0.4656,
+            "ic_count": 305,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_085",
+            "ic_mean": -0.005786,
+            "ic_std": 0.089892,
+            "ir": -0.0644,
+            "t_stat": -1.124,
+            "ic_positive_ratio": 0.4656,
+            "ic_count": 305,
+            "theme": [
+              "volume",
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_070",
+            "ic_mean": -0.005379,
+            "ic_std": 0.083378,
+            "ir": -0.0645,
+            "t_stat": -1.186,
+            "ic_positive_ratio": 0.5,
+            "ic_count": 338,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_corr20",
+            "ic_mean": -0.004135,
+            "ic_std": 0.064101,
+            "ir": -0.0645,
+            "t_stat": -1.161,
+            "ic_positive_ratio": 0.466,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "microstructure"
+            ]
+          },
+          {
+            "id": "qlib158_imin60",
+            "ic_mean": -0.007877,
+            "ic_std": 0.121789,
+            "ir": -0.0647,
+            "t_stat": -1.09,
+            "ic_positive_ratio": 0.4507,
+            "ic_count": 284,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vstd20",
+            "ic_mean": -0.003671,
+            "ic_std": 0.055868,
+            "ir": -0.0657,
+            "t_stat": -1.183,
+            "ic_positive_ratio": 0.4753,
+            "ic_count": 324,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_148",
+            "ic_mean": -0.004632,
+            "ic_std": 0.070272,
+            "ir": -0.0659,
+            "t_stat": -1.085,
+            "ic_positive_ratio": 0.4908,
+            "ic_count": 271,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_007",
+            "ic_mean": -0.003889,
+            "ic_std": 0.058913,
+            "ir": -0.066,
+            "t_stat": -1.099,
+            "ic_positive_ratio": 0.444,
+            "ic_count": 277,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_152",
+            "ic_mean": -0.007522,
+            "ic_std": 0.112824,
+            "ir": -0.0667,
+            "t_stat": -1.218,
+            "ic_positive_ratio": 0.4521,
+            "ic_count": 334,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "alpha101_095",
+            "ic_mean": -0.003827,
+            "ic_std": 0.056981,
+            "ir": -0.0672,
+            "t_stat": -1.089,
+            "ic_positive_ratio": 0.4981,
+            "ic_count": 263,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_178",
+            "ic_mean": -0.007999,
+            "ic_std": 0.118332,
+            "ir": -0.0676,
+            "t_stat": -1.274,
+            "ic_positive_ratio": 0.4423,
+            "ic_count": 355,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_155",
+            "ic_mean": -0.003566,
+            "ic_std": 0.052475,
+            "ir": -0.0679,
+            "t_stat": -1.289,
+            "ic_positive_ratio": 0.4889,
+            "ic_count": 360,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_015",
+            "ic_mean": -0.009185,
+            "ic_std": 0.134917,
+            "ir": -0.0681,
+            "t_stat": -1.283,
+            "ic_positive_ratio": 0.4732,
+            "ic_count": 355,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_183",
+            "ic_mean": -0.003875,
+            "ic_std": 0.056942,
+            "ir": -0.0681,
+            "t_stat": -1.126,
+            "ic_positive_ratio": 0.427,
+            "ic_count": 274,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_095",
+            "ic_mean": -0.005866,
+            "ic_std": 0.085875,
+            "ir": -0.0683,
+            "t_stat": -1.23,
+            "ic_positive_ratio": 0.4877,
+            "ic_count": 324,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "gtja191_081",
+            "ic_mean": -0.005797,
+            "ic_std": 0.084488,
+            "ir": -0.0686,
+            "t_stat": -1.304,
+            "ic_positive_ratio": 0.4626,
+            "ic_count": 361,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_064",
+            "ic_mean": -0.005153,
+            "ic_std": 0.074862,
+            "ir": -0.0688,
+            "t_stat": -0.964,
+            "ic_positive_ratio": 0.4235,
+            "ic_count": 196,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_052",
+            "ic_mean": -0.007285,
+            "ic_std": 0.104914,
+            "ir": -0.0694,
+            "t_stat": -0.795,
+            "ic_positive_ratio": 0.4733,
+            "ic_count": 131,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_vstd5",
+            "ic_mean": -0.003057,
+            "ic_std": 0.043164,
+            "ir": -0.0708,
+            "t_stat": -1.304,
+            "ic_positive_ratio": 0.4985,
+            "ic_count": 339,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_150",
+            "ic_mean": -0.006275,
+            "ic_std": 0.087854,
+            "ir": -0.0714,
+            "t_stat": -1.357,
+            "ic_positive_ratio": 0.5097,
+            "ic_count": 361,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_003",
+            "ic_mean": -0.003022,
+            "ic_std": 0.041758,
+            "ir": -0.0724,
+            "t_stat": -1.323,
+            "ic_positive_ratio": 0.4431,
+            "ic_count": 334,
+            "theme": [
+              "volume",
+              "reversal"
+            ]
+          },
+          {
+            "id": "gtja191_105",
+            "ic_mean": -0.003022,
+            "ic_std": 0.041758,
+            "ir": -0.0724,
+            "t_stat": -1.323,
+            "ic_positive_ratio": 0.4431,
+            "ic_count": 334,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_065",
+            "ic_mean": -0.005254,
+            "ic_std": 0.071972,
+            "ir": -0.073,
+            "t_stat": -1.202,
+            "ic_positive_ratio": 0.4686,
+            "ic_count": 271,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "academic_mkt_rf",
+            "ic_mean": -0.009334,
+            "ic_std": 0.125793,
+            "ir": -0.0742,
+            "t_stat": -1.372,
+            "ic_positive_ratio": 0.4795,
+            "ic_count": 342,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntn5",
+            "ic_mean": -0.007319,
+            "ic_std": 0.09839,
+            "ir": -0.0744,
+            "t_stat": -1.409,
+            "ic_positive_ratio": 0.4763,
+            "ic_count": 359,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_077",
+            "ic_mean": -0.00465,
+            "ic_std": 0.061977,
+            "ir": -0.075,
+            "t_stat": -1.351,
+            "ic_positive_ratio": 0.4444,
+            "ic_count": 324,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "academic_corr_rewire",
+            "ic_mean": -0.005437,
+            "ic_std": 0.070755,
+            "ir": -0.0768,
+            "t_stat": -1.17,
+            "ic_positive_ratio": 0.4267,
+            "ic_count": 232,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_122",
+            "ic_mean": -0.009841,
+            "ic_std": 0.127444,
+            "ir": -0.0772,
+            "t_stat": -1.465,
+            "ic_positive_ratio": 0.4611,
+            "ic_count": 360,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "gtja191_134",
+            "ic_mean": -0.008773,
+            "ic_std": 0.11293,
+            "ir": -0.0777,
+            "t_stat": -1.455,
+            "ic_positive_ratio": 0.4843,
+            "ic_count": 351,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "alpha101_061",
+            "ic_mean": -0.005634,
+            "ic_std": 0.069958,
+            "ir": -0.0805,
+            "t_stat": -0.976,
+            "ic_positive_ratio": 0.4286,
+            "ic_count": 147,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_rsqr5",
+            "ic_mean": -0.005677,
+            "ic_std": 0.068704,
+            "ir": -0.0826,
+            "t_stat": -1.521,
+            "ic_positive_ratio": 0.4661,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_imin5",
+            "ic_mean": -0.008086,
+            "ic_std": 0.096846,
+            "ir": -0.0835,
+            "t_stat": -1.537,
+            "ic_positive_ratio": 0.4366,
+            "ic_count": 339,
+            "theme": [
+              "momentum"
+            ]
+          },
+          {
+            "id": "qlib158_cntn60",
+            "ic_mean": -0.010653,
+            "ic_std": 0.117899,
+            "ir": -0.0904,
+            "t_stat": -1.596,
+            "ic_positive_ratio": 0.4391,
+            "ic_count": 312,
+            "theme": [
+              "reversal"
+            ]
+          },
+          {
+            "id": "alpha101_039",
+            "ic_mean": -0.010756,
+            "ic_std": 0.117771,
+            "ir": -0.0913,
+            "t_stat": -1.005,
+            "ic_positive_ratio": 0.4793,
+            "ic_count": 121,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_wvma10",
+            "ic_mean": -0.005131,
+            "ic_std": 0.054456,
+            "ir": -0.0942,
+            "t_stat": -1.719,
+            "ic_positive_ratio": 0.4775,
+            "ic_count": 333,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "alpha101_021",
+            "ic_mean": -0.007282,
+            "ic_std": 0.07716,
+            "ir": -0.0944,
+            "t_stat": -1.73,
+            "ic_positive_ratio": 0.4524,
+            "ic_count": 336,
+            "theme": [
+              "momentum",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_004",
+            "ic_mean": -0.007282,
+            "ic_std": 0.07716,
+            "ir": -0.0944,
+            "t_stat": -1.73,
+            "ic_positive_ratio": 0.4524,
+            "ic_count": 336,
+            "theme": [
+              "momentum",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_wvma5",
+            "ic_mean": -0.005587,
+            "ic_std": 0.056575,
+            "ir": -0.0987,
+            "t_stat": -1.815,
+            "ic_positive_ratio": 0.4852,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_109",
+            "ic_mean": -0.007361,
+            "ic_std": 0.069777,
+            "ir": -0.1055,
+            "t_stat": -2.004,
+            "ic_positive_ratio": 0.4709,
+            "ic_count": 361,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_102",
+            "ic_mean": -0.006099,
+            "ic_std": 0.055189,
+            "ir": -0.1105,
+            "t_stat": -2.097,
+            "ic_positive_ratio": 0.45,
+            "ic_count": 360,
+            "theme": [
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_wvma30",
+            "ic_mean": -0.007151,
+            "ic_std": 0.064657,
+            "ir": -0.1106,
+            "t_stat": -1.957,
+            "ic_positive_ratio": 0.4281,
+            "ic_count": 313,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_097",
+            "ic_mean": -0.009691,
+            "ic_std": 0.074684,
+            "ir": -0.1298,
+            "t_stat": -2.371,
+            "ic_positive_ratio": 0.4521,
+            "ic_count": 334,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_vsumd5",
+            "ic_mean": -0.006875,
+            "ic_std": 0.052528,
+            "ir": -0.1309,
+            "t_stat": -2.406,
+            "ic_positive_ratio": 0.4497,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsump5",
+            "ic_mean": -0.006874,
+            "ic_std": 0.052528,
+            "ir": -0.1309,
+            "t_stat": -2.406,
+            "ic_positive_ratio": 0.4497,
+            "ic_count": 338,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_100",
+            "ic_mean": -0.009904,
+            "ic_std": 0.075405,
+            "ir": -0.1313,
+            "t_stat": -2.364,
+            "ic_positive_ratio": 0.4383,
+            "ic_count": 324,
+            "theme": [
+              "volatility",
+              "volume"
+            ]
+          },
+          {
+            "id": "qlib158_wvma20",
+            "ic_mean": -0.007892,
+            "ic_std": 0.060026,
+            "ir": -0.1315,
+            "t_stat": -2.363,
+            "ic_positive_ratio": 0.4396,
+            "ic_count": 323,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsumd30",
+            "ic_mean": -0.007473,
+            "ic_std": 0.05291,
+            "ir": -0.1412,
+            "t_stat": -2.499,
+            "ic_positive_ratio": 0.4505,
+            "ic_count": 313,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsump30",
+            "ic_mean": -0.007473,
+            "ic_std": 0.05291,
+            "ir": -0.1412,
+            "t_stat": -2.499,
+            "ic_positive_ratio": 0.4505,
+            "ic_count": 313,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "academic_hml",
+            "ic_mean": -0.021892,
+            "ic_std": 0.153113,
+            "ir": -0.143,
+            "t_stat": -1.527,
+            "ic_positive_ratio": 0.4123,
+            "ic_count": 114,
+            "theme": [
+              "value"
+            ]
+          },
+          {
+            "id": "qlib158_vsumd20",
+            "ic_mean": -0.007623,
+            "ic_std": 0.052741,
+            "ir": -0.1445,
+            "t_stat": -2.598,
+            "ic_positive_ratio": 0.4056,
+            "ic_count": 323,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsump20",
+            "ic_mean": -0.007623,
+            "ic_std": 0.052741,
+            "ir": -0.1445,
+            "t_stat": -2.598,
+            "ic_positive_ratio": 0.4056,
+            "ic_count": 323,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_165",
+            "ic_mean": -0.00902,
+            "ic_std": 0.061998,
+            "ir": -0.1455,
+            "t_stat": -2.068,
+            "ic_positive_ratio": 0.4257,
+            "ic_count": 202,
+            "theme": [
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsumd60",
+            "ic_mean": -0.007292,
+            "ic_std": 0.049142,
+            "ir": -0.1484,
+            "t_stat": -2.496,
+            "ic_positive_ratio": 0.3816,
+            "ic_count": 283,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "qlib158_vsump60",
+            "ic_mean": -0.007292,
+            "ic_std": 0.049142,
+            "ir": -0.1484,
+            "t_stat": -2.496,
+            "ic_positive_ratio": 0.3816,
+            "ic_count": 283,
+            "theme": [
+              "volume",
+              "volatility"
+            ]
+          },
+          {
+            "id": "gtja191_080",
+            "ic_mean": -0.007898,
+            "ic_std": 0.052966,
+            "ir": -0.1491,
+            "t_stat": -2.817,
+            "ic_positive_ratio": 0.4482,
+            "ic_count": 357,
+            "theme": [
+              "volume"
+            ]
+          }
+        ],
+        "skipped_examples": [
+          {
+            "id": "alpha101_048",
+            "reason": "alpha101_048: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_056",
+            "reason": "alpha101_056: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_058",
+            "reason": "alpha101_058: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_059",
+            "reason": "alpha101_059: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_063",
+            "reason": "alpha101_063: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_067",
+            "reason": "alpha101_067: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_069",
+            "reason": "alpha101_069: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_070",
+            "reason": "alpha101_070: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_076",
+            "reason": "alpha101_076: panel missing sector tag"
+          },
+          {
+            "id": "alpha101_079",
+            "reason": "alpha101_079: panel missing sector tag"
+          }
+        ]
+      }
+    }
+  ]
+}

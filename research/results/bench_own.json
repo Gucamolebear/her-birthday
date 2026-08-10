@@ -1,0 +1,416 @@
+{
+  "windows": [
+    {
+      "window": {
+        "start": "2013-11-11",
+        "end": "2014-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.003152,
+          "ic_std": 0.106439,
+          "ir": 0.0296,
+          "t_stat": 0.555,
+          "ic_positive_ratio": 0.4929,
+          "ic_count": 351,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.012307,
+          "ic_std": 0.109455,
+          "ir": 0.1124,
+          "t_stat": 2.151,
+          "ic_positive_ratio": 0.5765,
+          "ic_count": 366,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.004335,
+          "ic_std": 0.087096,
+          "ir": 0.0498,
+          "t_stat": 0.933,
+          "ic_positive_ratio": 0.5043,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.003721,
+          "ic_std": 0.083183,
+          "ir": 0.0447,
+          "t_stat": 0.828,
+          "ic_positive_ratio": 0.5073,
+          "ic_count": 343,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": 0.004872,
+          "ic_std": 0.069334,
+          "ir": 0.0703,
+          "t_stat": 1.221,
+          "ic_positive_ratio": 0.4868,
+          "ic_count": 302,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.0027,
+          "ic_std": 0.046079,
+          "ir": -0.0586,
+          "t_stat": -1.098,
+          "ic_positive_ratio": 0.4957,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3171,
+        "ctl_001~oic_001": 0.7278,
+        "ctl_001~oic_002": 0.7061,
+        "ctl_001~oic_003": 0.4863,
+        "ctl_001~oic_004": 0.0173,
+        "ctl_002~oic_001": -0.2504,
+        "ctl_002~oic_002": -0.2697,
+        "ctl_002~oic_003": -0.208,
+        "ctl_002~oic_004": -0.0263,
+        "oic_001~oic_002": 0.9337,
+        "oic_001~oic_003": 0.726,
+        "oic_001~oic_004": 0.0302,
+        "oic_002~oic_003": 0.7086,
+        "oic_002~oic_004": 0.0244,
+        "oic_003~oic_004": 0.0196
+      }
+    },
+    {
+      "window": {
+        "start": "2014-11-11",
+        "end": "2015-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.00635,
+          "ic_std": 0.13922,
+          "ir": 0.0456,
+          "t_stat": 0.854,
+          "ic_positive_ratio": 0.5271,
+          "ic_count": 351,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.003374,
+          "ic_std": 0.14488,
+          "ir": 0.0233,
+          "t_stat": 0.446,
+          "ic_positive_ratio": 0.5219,
+          "ic_count": 366,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.009557,
+          "ic_std": 0.124043,
+          "ir": 0.077,
+          "t_stat": 1.443,
+          "ic_positive_ratio": 0.5527,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.008937,
+          "ic_std": 0.116757,
+          "ir": 0.0765,
+          "t_stat": 1.418,
+          "ic_positive_ratio": 0.5452,
+          "ic_count": 343,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": 0.006227,
+          "ic_std": 0.109009,
+          "ir": 0.0571,
+          "t_stat": 0.993,
+          "ic_positive_ratio": 0.5033,
+          "ic_count": 302,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.001242,
+          "ic_std": 0.065605,
+          "ir": -0.0189,
+          "t_stat": -0.355,
+          "ic_positive_ratio": 0.5043,
+          "ic_count": 351,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3262,
+        "ctl_001~oic_001": 0.7411,
+        "ctl_001~oic_002": 0.7197,
+        "ctl_001~oic_003": 0.5172,
+        "ctl_001~oic_004": -0.0131,
+        "ctl_002~oic_001": -0.2585,
+        "ctl_002~oic_002": -0.276,
+        "ctl_002~oic_003": -0.2111,
+        "ctl_002~oic_004": -0.0019,
+        "oic_001~oic_002": 0.936,
+        "oic_001~oic_003": 0.7477,
+        "oic_001~oic_004": -0.0061,
+        "oic_002~oic_003": 0.732,
+        "oic_002~oic_004": -0.0081,
+        "oic_003~oic_004": -0.007
+      }
+    },
+    {
+      "window": {
+        "start": "2015-11-11",
+        "end": "2016-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 272,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": 0.001211,
+          "ic_std": 0.133795,
+          "ir": 0.0091,
+          "t_stat": 0.141,
+          "ic_positive_ratio": 0.5021,
+          "ic_count": 243,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": -0.000879,
+          "ic_std": 0.151957,
+          "ir": -0.0058,
+          "t_stat": -0.108,
+          "ic_positive_ratio": 0.5187,
+          "ic_count": 347,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": 0.003095,
+          "ic_std": 0.123072,
+          "ir": 0.0251,
+          "t_stat": 0.392,
+          "ic_positive_ratio": 0.5021,
+          "ic_count": 243,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": 0.002212,
+          "ic_std": 0.114609,
+          "ir": 0.0193,
+          "t_stat": 0.291,
+          "ic_positive_ratio": 0.5154,
+          "ic_count": 227,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": -0.004683,
+          "ic_std": 0.105475,
+          "ir": -0.0444,
+          "t_stat": -0.535,
+          "ic_positive_ratio": 0.4483,
+          "ic_count": 145,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": 0.004908,
+          "ic_std": 0.060741,
+          "ir": 0.0808,
+          "t_stat": 1.26,
+          "ic_positive_ratio": 0.5267,
+          "ic_count": 243,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3238,
+        "ctl_001~oic_001": 0.751,
+        "ctl_001~oic_002": 0.7217,
+        "ctl_001~oic_003": 0.5235,
+        "ctl_001~oic_004": 0.0077,
+        "ctl_002~oic_001": -0.2558,
+        "ctl_002~oic_002": -0.2662,
+        "ctl_002~oic_003": -0.1916,
+        "ctl_002~oic_004": -0.0113,
+        "oic_001~oic_002": 0.9303,
+        "oic_001~oic_003": 0.7604,
+        "oic_001~oic_004": 0.0,
+        "oic_002~oic_003": 0.7397,
+        "oic_002~oic_004": -0.0107,
+        "oic_003~oic_004": -0.0164
+      }
+    },
+    {
+      "window": {
+        "start": "2016-11-11",
+        "end": "2017-11-10"
+      },
+      "universe_size": 1500,
+      "trading_days": 252,
+      "own": [
+        {
+          "id": "ctl_001",
+          "ic_mean": -0.007982,
+          "ic_std": 0.115803,
+          "ir": -0.0689,
+          "t_stat": -1.239,
+          "ic_positive_ratio": 0.4737,
+          "ic_count": 323,
+          "theme": [
+            "momentum"
+          ]
+        },
+        {
+          "id": "ctl_002",
+          "ic_mean": 0.001082,
+          "ic_std": 0.127578,
+          "ir": 0.0085,
+          "t_stat": 0.16,
+          "ic_positive_ratio": 0.4706,
+          "ic_count": 357,
+          "theme": [
+            "reversal"
+          ]
+        },
+        {
+          "id": "oic_001",
+          "ic_mean": -0.006811,
+          "ic_std": 0.103189,
+          "ir": -0.066,
+          "t_stat": -1.186,
+          "ic_positive_ratio": 0.4706,
+          "ic_count": 323,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_002",
+          "ic_mean": -0.006523,
+          "ic_std": 0.099667,
+          "ir": -0.0655,
+          "t_stat": -1.162,
+          "ic_positive_ratio": 0.4698,
+          "ic_count": 315,
+          "theme": [
+            "microstructure",
+            "volume"
+          ]
+        },
+        {
+          "id": "oic_003",
+          "ic_mean": -0.004945,
+          "ic_std": 0.089107,
+          "ir": -0.0555,
+          "t_stat": -0.919,
+          "ic_positive_ratio": 0.4927,
+          "ic_count": 274,
+          "theme": [
+            "microstructure",
+            "momentum"
+          ]
+        },
+        {
+          "id": "oic_004",
+          "ic_mean": -0.00102,
+          "ic_std": 0.05812,
+          "ir": -0.0175,
+          "t_stat": -0.315,
+          "ic_positive_ratio": 0.5015,
+          "ic_count": 323,
+          "theme": [
+            "microstructure",
+            "quality"
+          ]
+        }
+      ],
+      "own_cross_correlation": {
+        "ctl_001~ctl_002": -0.3206,
+        "ctl_001~oic_001": 0.7568,
+        "ctl_001~oic_002": 0.7346,
+        "ctl_001~oic_003": 0.5247,
+        "ctl_001~oic_004": 0.0278,
+        "ctl_002~oic_001": -0.256,
+        "ctl_002~oic_002": -0.2761,
+        "ctl_002~oic_003": -0.2168,
+        "ctl_002~oic_004": -0.027,
+        "oic_001~oic_002": 0.945,
+        "oic_001~oic_003": 0.7454,
+        "oic_001~oic_004": 0.0362,
+        "oic_002~oic_003": 0.74,
+        "oic_002~oic_004": 0.0301,
+        "oic_003~oic_004": 0.0274
+      }
+    }
+  ]
+}
